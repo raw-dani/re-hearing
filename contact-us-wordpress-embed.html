@@ -1,0 +1,369 @@
+<!-- ==========================================================================
+  RE HEARING SOLUTIONS — HALAMAN CONTACT US (WORDPRESS EMBED READY)
+  Tanpa <header> & <footer>. Siap ditempel ke Custom HTML / Elementor HTML.
+========================================================================== -->
+
+<div id="rh-contact-wrapper">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+    #rh-contact-wrapper {
+      --rh-green-dark: #063b1f;
+      --rh-green-primary: #0d6e3a;
+      --rh-green-bright: #159922;
+      --rh-teal-accent: #0d6e52;
+      --rh-mint-bg: #f3faf5;
+      --rh-mint-soft: #e6f5eb;
+      --rh-white: #ffffff;
+      --rh-text-main: #1a2920;
+      --rh-text-muted: #4b5e53;
+      --rh-border: #d7e8dc;
+      --rh-shadow-sm: 0 4px 16px rgba(6, 59, 31, 0.06);
+      --rh-shadow-md: 0 12px 32px rgba(6, 59, 31, 0.10);
+      --rh-radius-md: 14px;
+      --rh-radius-lg: 20px;
+
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: var(--rh-text-main);
+      line-height: 1.65;
+      background-color: var(--rh-white);
+      overflow-x: hidden;
+    }
+
+    #rh-contact-wrapper *,
+    #rh-contact-wrapper *::before,
+    #rh-contact-wrapper *::after {
+      box-sizing: border-box;
+    }
+
+    #rh-contact-wrapper a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .rh-container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .rh-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background-color: var(--rh-mint-soft);
+      color: var(--rh-green-dark);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .rh-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 10px;
+      font-size: 14.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.22s ease;
+      border: 2px solid transparent;
+      font-family: inherit;
+    }
+
+    .rh-btn-primary {
+      background: linear-gradient(135deg, var(--rh-green-primary) 0%, var(--rh-green-bright) 100%);
+      color: var(--rh-white) !important;
+      box-shadow: 0 6px 18px rgba(21, 153, 34, 0.24);
+    }
+
+    .rh-btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(21, 153, 34, 0.32);
+    }
+
+    /* Hero */
+    .rh-contact-hero {
+      padding: 64px 0 44px;
+      background: radial-gradient(circle at top right, #e6f6ec 0%, #ffffff 60%);
+      text-align: center;
+    }
+
+    .rh-contact-hero h1 {
+      font-size: clamp(30px, 3.8vw, 42px);
+      font-weight: 800;
+      color: var(--rh-green-dark);
+      margin: 0 0 14px;
+      line-height: 1.2;
+    }
+
+    .rh-contact-hero p {
+      font-size: 16.5px;
+      color: var(--rh-text-muted);
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    /* Contact Info Cards */
+    .rh-contact-section {
+      padding: 52px 0 68px;
+      background-color: var(--rh-mint-bg);
+    }
+
+    .rh-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-bottom: 32px;
+    }
+
+    .rh-grid-2 {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .rh-card {
+      background: var(--rh-white);
+      border: 1px solid var(--rh-border);
+      border-radius: var(--rh-radius-md);
+      padding: 26px;
+      box-shadow: var(--rh-shadow-sm);
+    }
+
+    .rh-info-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: var(--rh-mint-soft);
+      color: var(--rh-green-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+    }
+
+    .rh-card h2,
+    .rh-card h3 {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--rh-green-dark);
+      margin: 0 0 8px;
+    }
+
+    .rh-card p {
+      font-size: 14.5px;
+      color: var(--rh-text-muted);
+      margin: 0;
+    }
+
+    .rh-card ul {
+      margin: 12px 0 0;
+      padding-left: 18px;
+      font-size: 14.5px;
+      color: var(--rh-text-main);
+    }
+
+    .rh-card li {
+      margin-bottom: 6px;
+    }
+
+    /* Form */
+    .rh-form-group {
+      margin-bottom: 16px;
+    }
+
+    .rh-form-group label {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--rh-green-dark);
+      margin-bottom: 6px;
+    }
+
+    .rh-form-control {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid var(--rh-border);
+      border-radius: 10px;
+      font-size: 14.5px;
+      font-family: inherit;
+      color: var(--rh-text-main);
+      background: var(--rh-mint-bg);
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+
+    .rh-form-control:focus {
+      border-color: var(--rh-green-primary);
+      background: var(--rh-white);
+    }
+
+    /* Floating WhatsApp */
+    .rh-wa-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 9999;
+      background-color: #25d366;
+      color: #ffffff !important;
+      padding: 13px 20px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.38);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .rh-wa-float:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px rgba(37, 211, 102, 0.48);
+    }
+
+    @media (max-width: 992px) {
+      .rh-grid-3,
+      .rh-grid-2 {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .rh-wa-float span.rh-wa-text {
+        display: none;
+      }
+      .rh-wa-float {
+        padding: 14px;
+      }
+    }
+  </style>
+
+  <!-- HERO -->
+  <section class="rh-contact-hero">
+    <div class="rh-container">
+      <div class="rh-badge">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Hubungi Kami
+      </div>
+      <h1>Siap Mendampingi Kebutuhan Pendengaran Anda</h1>
+      <p>
+        Hubungi tim RE Hearing Solutions untuk konsultasi gratis, informasi produk, atau penjadwalan janji temu di Rumah Sakit mitra KSO dan layanan Home Service Surabaya.
+      </p>
+    </div>
+  </section>
+
+  <!-- KONTAK & FORM -->
+  <section class="rh-contact-section">
+    <div class="rh-container">
+      <!-- 3 Kartu Kontak Utama -->
+      <div class="rh-grid-3">
+        <div class="rh-card">
+          <div class="rh-info-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <h3>WhatsApp &amp; Telepon</h3>
+          <p><strong>085151993382</strong><br/>Respon cepat untuk konsultasi &amp; janji temu.</p>
+        </div>
+
+        <div class="rh-card">
+          <div class="rh-info-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </div>
+          <h3>Email Resmi</h3>
+          <p><strong>halo@re-hearing.com</strong><br/>Untuk pertanyaan umum &amp; kerja sama mitra.</p>
+        </div>
+
+        <div class="rh-card">
+          <div class="rh-info-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3>Jam Operasional</h3>
+          <p><strong>Senin &ndash; Sabtu</strong><br/>09.00 &ndash; 17.00 WIB (Sesuai jadwal RS KSO &amp; Appointment)</p>
+        </div>
+      </div>
+
+      <!-- Jadwal Lokasi & Form Janji Temu -->
+      <div class="rh-grid-2">
+        <div class="rh-card">
+          <h2>Jadwal Kunjungan RS KSO &amp; Home Service</h2>
+          <p>Pilih lokasi atau layanan yang paling dekat dengan Anda:</p>
+          <ul>
+            <li><strong>Senin:</strong> RS Reksa Waluya Mojokerto</li>
+            <li><strong>Selasa:</strong> RSUD Jombang</li>
+            <li><strong>Rabu:</strong> RS Wonolangan Probolinggo</li>
+            <li><strong>Kamis:</strong> RS Aisyiyah Bojonegoro</li>
+            <li><strong>Jumat:</strong> RS Al Irsyad Surabaya</li>
+            <li><strong>Sabtu:</strong> RSUD Padangan Bojonegoro</li>
+          </ul>
+          <p style="margin-top:14px; font-size:14px; background:var(--rh-mint-bg); padding:12px 14px; border-radius:10px; border:1px solid var(--rh-border); color:var(--rh-green-dark);">
+            <strong>Surabaya Home Service:</strong> Free Ongkir.<br/>
+            <strong>Mitra RS &amp; Apotik Lainnya (By Appointment):</strong> RSUD Soegiri Lamongan, RSUD Zyn Sampang, RSUD Smart Pamekasan, Apotik Nusa Bojonegoro, Apotik Tunjung Wilis Nganjuk, RS Bhayangkara Porong Sidoarjo, dan RS Mitra Sehat Situbondo.
+          </p>
+        </div>
+
+        <div class="rh-card">
+          <h2>Kirim Pesan / Buat Janji Temu</h2>
+          <p style="margin-bottom:16px;">Isi formulir singkat di bawah ini, pesan Anda akan langsung terhubung ke WhatsApp tim kami.</p>
+          <form id="rh-wa-form">
+            <div class="rh-form-group">
+              <label for="rh-name">Nama Lengkap</label>
+              <input type="text" id="rh-name" class="rh-form-control" placeholder="Contoh: Bapak Budi Santoso" required />
+            </div>
+            <div class="rh-form-group">
+              <label for="rh-location">Lokasi / Layanan yang Diminati</label>
+              <select id="rh-location" class="rh-form-control">
+                <option value="Surabaya Home Service (Free Ongkir)">Surabaya Home Service (Free Ongkir)</option>
+                <option value="RS Reksa Waluya Mojokerto (Senin)">RS Reksa Waluya Mojokerto (Senin)</option>
+                <option value="RSUD Jombang (Selasa)">RSUD Jombang (Selasa)</option>
+                <option value="RS Wonolangan Probolinggo (Rabu)">RS Wonolangan Probolinggo (Rabu)</option>
+                <option value="RS Aisyiyah Bojonegoro (Kamis)">RS Aisyiyah Bojonegoro (Kamis)</option>
+                <option value="RS Al Irsyad Surabaya (Jumat)">RS Al Irsyad Surabaya (Jumat)</option>
+                <option value="RSUD Padangan Bojonegoro (Sabtu)">RSUD Padangan Bojonegoro (Sabtu)</option>
+                <option value="RS / Apotik Mitra Lainnya (By Appointment)">RS / Apotik Mitra Lainnya (By Appointment)</option>
+                <option value="Konsultasi Online">Konsultasi Online</option>
+              </select>
+            </div>
+            <div class="rh-form-group">
+              <label for="rh-msg">Keluhan / Pertanyaan Singkat</label>
+              <textarea id="rh-msg" rows="3" class="rh-form-control" placeholder="Ceritakan singkat kebutuhan Anda atau orang tua Anda..."></textarea>
+            </div>
+            <button type="submit" class="rh-btn rh-btn-primary" style="width:100%;">Kirim via WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOMBOL WHATSAPP MENGAMBANG -->
+  <a href="https://wa.me/6285151993382?text=Halo%20RE%20Hearing%20Solutions,%20saya%20ingin%20konsultasi." target="_blank" rel="noopener" class="rh-wa-float" aria-label="Konsultasi via WhatsApp">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.531.078-1.203.109-1.938-.125-.453-.141-1.031-.328-1.766-.641-3.094-1.328-5.109-4.453-5.266-4.656-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .406.016.594.016.188 0 .438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.422-.469.563-.156.156-.328.328-.141.656.188.328.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.625 1.609.328.156.516.125.703-.094.188-.219.813-.953 1.031-1.281.219-.328.438-.266.734-.156.297.109 1.891.891 2.219 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z"/>
+    </svg>
+    <span class="rh-wa-text">Konsultasi WhatsApp</span>
+  </a>
+
+  <script>
+    (function () {
+      var form = document.getElementById('rh-wa-form');
+      if (!form) return;
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = document.getElementById('rh-name').value.trim();
+        var loc = document.getElementById('rh-location').value;
+        var msg = document.getElementById('rh-msg').value.trim();
+        var text = 'Halo RE Hearing Solutions,%0ANama: ' + encodeURIComponent(name) +
+                   '%0ALokasi/Layanan: ' + encodeURIComponent(loc) +
+                   (msg ? '%0APesan: ' + encodeURIComponent(msg) : '');
+        window.open('https://wa.me/6285151993382?text=' + text, '_blank', 'noopener');
+      });
+    })();
+  </script>
+</div>

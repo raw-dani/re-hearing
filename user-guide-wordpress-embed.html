@@ -1,0 +1,370 @@
+<!-- ==========================================================================
+  RE HEARING SOLUTIONS — HALAMAN HEARING AID USER GUIDE (WORDPRESS EMBED READY)
+  Tanpa <header> & <footer>. Siap ditempel ke Custom HTML / Elementor HTML.
+========================================================================== -->
+
+<div id="rh-guide-wrapper">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+    #rh-guide-wrapper {
+      --rh-green-dark: #063b1f;
+      --rh-green-primary: #0d6e3a;
+      --rh-green-bright: #159922;
+      --rh-teal-accent: #0d6e52;
+      --rh-mint-bg: #f3faf5;
+      --rh-mint-soft: #e6f5eb;
+      --rh-white: #ffffff;
+      --rh-text-main: #1a2920;
+      --rh-text-muted: #4b5e53;
+      --rh-border: #d7e8dc;
+      --rh-shadow-sm: 0 4px 16px rgba(6, 59, 31, 0.06);
+      --rh-shadow-md: 0 12px 32px rgba(6, 59, 31, 0.10);
+      --rh-radius-md: 14px;
+      --rh-radius-lg: 20px;
+
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: var(--rh-text-main);
+      line-height: 1.65;
+      background-color: var(--rh-white);
+      overflow-x: hidden;
+    }
+
+    #rh-guide-wrapper *,
+    #rh-guide-wrapper *::before,
+    #rh-guide-wrapper *::after {
+      box-sizing: border-box;
+    }
+
+    #rh-guide-wrapper a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .rh-container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .rh-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background-color: var(--rh-mint-soft);
+      color: var(--rh-green-dark);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .rh-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 10px;
+      font-size: 14.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.22s ease;
+      border: 2px solid transparent;
+    }
+
+    .rh-btn-white {
+      background-color: var(--rh-white);
+      color: var(--rh-green-dark) !important;
+      white-space: nowrap;
+    }
+
+    .rh-btn-white:hover {
+      background-color: var(--rh-mint-soft);
+      transform: translateY(-2px);
+    }
+
+    /* Hero */
+    .rh-guide-hero {
+      padding: 64px 0 44px;
+      background: radial-gradient(circle at top right, #e6f6ec 0%, #ffffff 60%);
+      text-align: center;
+    }
+
+    .rh-guide-hero h1 {
+      font-size: clamp(30px, 3.8vw, 42px);
+      font-weight: 800;
+      color: var(--rh-green-dark);
+      margin: 0 0 14px;
+      line-height: 1.2;
+    }
+
+    .rh-guide-hero p {
+      font-size: 16.5px;
+      color: var(--rh-text-muted);
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    /* Guide Grid */
+    .rh-guide-section {
+      padding: 52px 0 68px;
+      background-color: var(--rh-mint-bg);
+    }
+
+    .rh-guide-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 26px;
+    }
+
+    .rh-guide-card {
+      background: var(--rh-white);
+      border: 1px solid var(--rh-border);
+      border-radius: var(--rh-radius-lg);
+      overflow: hidden;
+      box-shadow: var(--rh-shadow-sm);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .rh-video-slot {
+      aspect-ratio: 16 / 9;
+      background: var(--rh-mint-soft);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+      color: var(--rh-green-dark);
+      border-bottom: 1px solid var(--rh-border);
+    }
+
+    .rh-video-slot strong {
+      margin: 10px 0 4px;
+      font-size: 15px;
+    }
+
+    .rh-video-slot span {
+      font-size: 13px;
+      color: var(--rh-text-muted);
+    }
+
+    .rh-guide-body {
+      padding: 24px 26px;
+    }
+
+    .rh-guide-step {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--rh-green-primary);
+      background: var(--rh-mint-soft);
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+
+    .rh-guide-body h2 {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--rh-green-dark);
+      margin: 0 0 10px;
+    }
+
+    .rh-guide-body ul {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 14.5px;
+      color: var(--rh-text-muted);
+    }
+
+    .rh-guide-body li {
+      margin-bottom: 6px;
+    }
+
+    /* CTA Banner */
+    .rh-cta-box {
+      margin-top: 36px;
+      background: linear-gradient(135deg, var(--rh-green-dark) 0%, var(--rh-teal-accent) 100%);
+      color: var(--rh-white);
+      border-radius: var(--rh-radius-lg);
+      padding: 36px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      box-shadow: var(--rh-shadow-md);
+    }
+
+    .rh-cta-box h2 {
+      font-size: clamp(20px, 2.6vw, 26px);
+      font-weight: 800;
+      margin: 0 0 6px;
+      color: var(--rh-white);
+    }
+
+    .rh-cta-box p {
+      margin: 0;
+      font-size: 14.5px;
+      opacity: 0.92;
+      max-width: 560px;
+    }
+
+    /* Floating WhatsApp */
+    .rh-wa-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 9999;
+      background-color: #25d366;
+      color: #ffffff !important;
+      padding: 13px 20px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.38);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .rh-wa-float:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px rgba(37, 211, 102, 0.48);
+    }
+
+    @media (max-width: 900px) {
+      .rh-guide-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .rh-cta-box {
+        padding: 26px 20px;
+      }
+      .rh-wa-float span.rh-wa-text {
+        display: none;
+      }
+      .rh-wa-float {
+        padding: 14px;
+      }
+    }
+  </style>
+
+  <!-- HERO -->
+  <section class="rh-guide-hero">
+    <div class="rh-container">
+      <div class="rh-badge">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+        Panduan Penggunaan Digital
+      </div>
+      <h1>Hearing Aid User Guide</h1>
+      <p>
+        Panduan video dan langkah praktis untuk membantu Anda serta keluarga memasang, mengatur, mengisi daya, membersihkan, dan merawat alat bantu dengar dengan benar.
+      </p>
+    </div>
+  </section>
+
+  <!-- DAFTAR VIDEO TUTORIAL & PANDUAN -->
+  <section class="rh-guide-section">
+    <div class="rh-container">
+      <div class="rh-guide-grid">
+        <!-- 1. Pemasangan -->
+        <article class="rh-guide-card">
+          <div class="rh-video-slot">
+            <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+            <strong>Video Tutorial #1: Cara Pemasangan</strong>
+            <span>Tempelkan embed YouTube / video MP4 tutorial pemasangan BTE, RIC, dan ITE/CIC di sini.</span>
+          </div>
+          <div class="rh-guide-body">
+            <span class="rh-guide-step">Panduan 1</span>
+            <h2>Pemasangan di Telinga yang Nyaman</h2>
+            <ul>
+              <li>Pastikan perangkat dalam kondisi mati sebelum dipasang ke telinga.</li>
+              <li>Kenali tanda warna (Merah untuk telinga kanan, Biru untuk telinga kiri).</li>
+              <li>Masukkan <em>earmold</em> atau <em>dome</em> secara perlahan hingga terasa pas tanpa menekan.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 2. Pengaturan -->
+        <article class="rh-guide-card">
+          <div class="rh-video-slot">
+            <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+            <strong>Video Tutorial #2: Pengaturan Volume &amp; Program</strong>
+            <span>Tempelkan embed YouTube / video MP4 tutorial tombol dan aplikasi smartphone di sini.</span>
+          </div>
+          <div class="rh-guide-body">
+            <span class="rh-guide-step">Panduan 2</span>
+            <h2>Pengaturan Volume &amp; Mode Suara</h2>
+            <ul>
+              <li>Gunakan tombol naik/turun atau aplikasi ponsel untuk menyesuaikan volume secara bertahap.</li>
+              <li>Pilih mode lingkungan (tenang, ramai, atau telepon) sesuai aktivitas Anda.</li>
+              <li>Jika suara terasa berdengung, periksa kembali posisi <em>dome</em> di liang telinga.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 3. Pengisian Daya -->
+        <article class="rh-guide-card">
+          <div class="rh-video-slot">
+            <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+            <strong>Video Tutorial #3: Pengisian Daya &amp; Baterai</strong>
+            <span>Tempelkan embed YouTube / video MP4 tutorial charging dock dan ganti baterai di sini.</span>
+          </div>
+          <div class="rh-guide-body">
+            <span class="rh-guide-step">Panduan 3</span>
+            <h2>Pengisian Daya &amp; Penggantian Baterai</h2>
+            <ul>
+              <li>Untuk model <em>Rechargeable</em>: letakkan unit pada kotak pengisi daya setiap malam hingga lampu indikator penuh.</li>
+              <li>Untuk model baterai sekali pakai: lepas stiker pelindung baterai dan tunggu 1 menit sebelum dimasukkan.</li>
+              <li>Keluarkan baterai jika perangkat tidak digunakan dalam waktu lama.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 4. Pembersihan & Pemeliharaan -->
+        <article class="rh-guide-card">
+          <div class="rh-video-slot">
+            <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+            <strong>Video Tutorial #4: Pembersihan &amp; Pemeliharaan</strong>
+            <span>Tempelkan embed YouTube / video MP4 tutorial pembersihan harian dan penyimpanan di sini.</span>
+          </div>
+          <div class="rh-guide-body">
+            <span class="rh-guide-step">Panduan 4</span>
+            <h2>Pembersihan &amp; Pemeliharaan Harian</h2>
+            <ul>
+              <li>Lap bodi perangkat setiap malam menggunakan kain kering yang lembut (hindari alkohol atau air).</li>
+              <li>Bersihkan kotoran telinga pada <em>dome</em> atau filter serumen dengan sikat kecil bawaan.</li>
+              <li>Simpan perangkat di dalam kotak pengering (<em>drying box</em>) agar terhindar dari kelembapan.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <!-- CTA Banner -->
+      <div class="rh-cta-box">
+        <div>
+          <h2>Butuh Bantuan Langsung Mengenai Penggunaan Perangkat?</h2>
+          <p>Tim kami siap memandu Anda melalui Video Call, WhatsApp, atau penjadwalan kunjungan di RS mitra KSO.</p>
+        </div>
+        <a href="https://wa.me/6285151993382?text=Halo%20RE%20Hearing%20Solutions,%20saya%20butuh%20panduan%20penggunaan%20alat%20bantu%20dengar." target="_blank" rel="noopener" class="rh-btn rh-btn-white">Tanya Tim via WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOMBOL WHATSAPP MENGAMBANG -->
+  <a href="https://wa.me/6285151993382?text=Halo%20RE%20Hearing%20Solutions,%20saya%20ingin%20konsultasi." target="_blank" rel="noopener" class="rh-wa-float" aria-label="Konsultasi via WhatsApp">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.531.078-1.203.109-1.938-.125-.453-.141-1.031-.328-1.766-.641-3.094-1.328-5.109-4.453-5.266-4.656-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .406.016.594.016.188 0 .438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.422-.469.563-.156.156-.328.328-.141.656.188.328.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.625 1.609.328.156.516.125.703-.094.188-.219.813-.953 1.031-1.281.219-.328.438-.266.734-.156.297.109 1.891.891 2.219 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z"/>
+    </svg>
+    <span class="rh-wa-text">Konsultasi WhatsApp</span>
+  </a>
+</div>

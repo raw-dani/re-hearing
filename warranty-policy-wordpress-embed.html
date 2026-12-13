@@ -1,0 +1,320 @@
+<!-- ==========================================================================
+  RE HEARING SOLUTIONS — HALAMAN WARRANTY POLICY (WORDPRESS EMBED READY)
+  Tanpa <header> & <footer>. Siap ditempel ke Custom HTML / Elementor HTML.
+========================================================================== -->
+
+<div id="rh-warranty-wrapper">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+    #rh-warranty-wrapper {
+      --rh-green-dark: #063b1f;
+      --rh-green-primary: #0d6e3a;
+      --rh-green-bright: #159922;
+      --rh-teal-accent: #0d6e52;
+      --rh-mint-bg: #f3faf5;
+      --rh-mint-soft: #e6f5eb;
+      --rh-white: #ffffff;
+      --rh-text-main: #1a2920;
+      --rh-text-muted: #4b5e53;
+      --rh-border: #d7e8dc;
+      --rh-shadow-sm: 0 4px 16px rgba(6, 59, 31, 0.06);
+      --rh-shadow-md: 0 12px 32px rgba(6, 59, 31, 0.10);
+      --rh-radius-md: 14px;
+      --rh-radius-lg: 20px;
+
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: var(--rh-text-main);
+      line-height: 1.65;
+      background-color: var(--rh-white);
+      overflow-x: hidden;
+    }
+
+    #rh-warranty-wrapper *,
+    #rh-warranty-wrapper *::before,
+    #rh-warranty-wrapper *::after {
+      box-sizing: border-box;
+    }
+
+    #rh-warranty-wrapper a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .rh-container {
+      width: 100%;
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .rh-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background-color: var(--rh-mint-soft);
+      color: var(--rh-green-dark);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .rh-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 10px;
+      font-size: 14.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.22s ease;
+      border: 2px solid transparent;
+    }
+
+    .rh-btn-white {
+      background-color: var(--rh-white);
+      color: var(--rh-green-dark) !important;
+      white-space: nowrap;
+    }
+
+    .rh-btn-white:hover {
+      background-color: var(--rh-mint-soft);
+      transform: translateY(-2px);
+    }
+
+    /* Hero */
+    .rh-warranty-hero {
+      padding: 64px 0 44px;
+      background: radial-gradient(circle at top right, #e6f6ec 0%, #ffffff 60%);
+      text-align: center;
+    }
+
+    .rh-warranty-hero h1 {
+      font-size: clamp(30px, 3.8vw, 42px);
+      font-weight: 800;
+      color: var(--rh-green-dark);
+      margin: 0 0 14px;
+      line-height: 1.2;
+    }
+
+    .rh-warranty-hero p {
+      font-size: 16.5px;
+      color: var(--rh-text-muted);
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    /* Policy Content */
+    .rh-warranty-section {
+      padding: 48px 0 64px;
+      background-color: var(--rh-mint-bg);
+    }
+
+    .rh-policy-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .rh-policy-card {
+      background: var(--rh-white);
+      border: 1px solid var(--rh-border);
+      border-radius: var(--rh-radius-md);
+      padding: 26px 28px;
+      box-shadow: var(--rh-shadow-sm);
+    }
+
+    .rh-policy-card h2 {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--rh-green-dark);
+      margin: 0 0 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .rh-inline-icon {
+      width: 22px;
+      height: 22px;
+      color: var(--rh-green-primary);
+      flex-shrink: 0;
+    }
+
+    .rh-policy-card p {
+      font-size: 14.5px;
+      color: var(--rh-text-muted);
+      margin: 0 0 10px;
+    }
+
+    .rh-policy-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .rh-policy-card ul {
+      margin: 8px 0 0;
+      padding-left: 18px;
+      font-size: 14.5px;
+      color: var(--rh-text-main);
+    }
+
+    .rh-policy-card li {
+      margin-bottom: 6px;
+    }
+
+    /* CTA Banner */
+    .rh-cta-box {
+      margin-top: 32px;
+      background: linear-gradient(135deg, var(--rh-green-dark) 0%, var(--rh-teal-accent) 100%);
+      color: var(--rh-white);
+      border-radius: var(--rh-radius-lg);
+      padding: 36px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      box-shadow: var(--rh-shadow-md);
+    }
+
+    .rh-cta-box h2 {
+      font-size: clamp(20px, 2.6vw, 26px);
+      font-weight: 800;
+      margin: 0 0 6px;
+      color: var(--rh-white);
+    }
+
+    .rh-cta-box p {
+      margin: 0;
+      font-size: 14.5px;
+      opacity: 0.92;
+      max-width: 540px;
+    }
+
+    /* Floating WhatsApp */
+    .rh-wa-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 9999;
+      background-color: #25d366;
+      color: #ffffff !important;
+      padding: 13px 20px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.38);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .rh-wa-float:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px rgba(37, 211, 102, 0.48);
+    }
+
+    @media (max-width: 640px) {
+      .rh-policy-card {
+        padding: 22px 20px;
+      }
+      .rh-cta-box {
+        padding: 26px 20px;
+      }
+      .rh-wa-float span.rh-wa-text {
+        display: none;
+      }
+      .rh-wa-float {
+        padding: 14px;
+      }
+    }
+  </style>
+
+  <!-- HERO -->
+  <section class="rh-warranty-hero">
+    <div class="rh-container">
+      <div class="rh-badge">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+        Ketentuan Garansi Resmi
+      </div>
+      <h1>Warranty Policy &mdash; RE Hearing Solutions</h1>
+      <p>
+        Setiap alat bantu dengar yang Anda peroleh dari RE Hearing Solutions dilindungi oleh garansi resmi dan dukungan perawatan berkala untuk ketenangan jangka panjang.
+      </p>
+    </div>
+  </section>
+
+  <!-- DETAIL KETENTUAN GARANSI -->
+  <section class="rh-warranty-section">
+    <div class="rh-container">
+      <div class="rh-policy-stack">
+        <div class="rh-policy-card">
+          <h2>
+            <svg class="rh-inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            1. Masa &amp; Cakupan Garansi Resmi
+          </h2>
+          <ul>
+            <li><strong>Masa Garansi:</strong> Berlaku selama <strong>2 hingga 3 tahun</strong> sejak tanggal pembelian (sesuai tipe dan seri perangkat yang tertera pada kartu garansi).</li>
+            <li><strong>Cakupan Perlindungan:</strong> Meliputi kerusakan komponen internal, mikrofon, receiver, maupun modul elektronik yang disebabkan oleh cacat produksi dalam pemakaian normal.</li>
+          </ul>
+        </div>
+
+        <div class="rh-policy-card">
+          <h2>
+            <svg class="rh-inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="15" x2="9" y1="9" y2="15"/><line x1="9" x2="15" y1="9" y2="15"/></svg>
+            2. Hal yang Tidak Ditanggung Garansi
+          </h2>
+          <ul>
+            <li>Kerusakan fisik akibat terjatuh, terbentur, pecah, atau tergigit hewan peliharaan.</li>
+            <li>Kerusakan akibat terendam air, keringat berlebih, atau cairan di luar batas ketahanan perangkat.</li>
+            <li>Korosi akibat kebocoran baterai yang dibiarkan terlalu lama di dalam perangkat.</li>
+            <li>Perangkat yang pernah dibongkar atau diperbaiki oleh pihak di luar pusat servis resmi kami.</li>
+            <li>Komponen habis pakai seperti <em>eartips</em>, selang (<em>tubing</em>), filter serumen, dan baterai sekali pakai.</li>
+          </ul>
+        </div>
+
+        <div class="rh-policy-card">
+          <h2>
+            <svg class="rh-inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
+            3. Layanan Perawatan Gratis Selama Masa Garansi
+          </h2>
+          <p>Selama masa garansi aktif, pelanggan berhak mendapatkan layanan pembersihan unit berkala, pengecekan performa suara, serta penyesuaian ulang (<em>fitting</em>) gratis sesuai jadwal RS mitra KSO atau layanan Home Service Surabaya.</p>
+        </div>
+
+        <div class="rh-policy-card">
+          <h2>
+            <svg class="rh-inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            4. Prosedur Klaim Garansi
+          </h2>
+          <ul>
+            <li><strong>Langkah 1:</strong> Siapkan kartu garansi resmi atau bukti pembelian (invoice) beserta unit perangkat.</li>
+            <li><strong>Langkah 2:</strong> Hubungi tim RE Hearing Solutions via WhatsApp untuk menjelaskan kendala yang dialami.</li>
+            <li><strong>Langkah 3:</strong> Serahkan unit melalui janji temu di RS mitra KSO, layanan Surabaya Home Service, atau kirimkan via ekspedisi aman ke pusat servis kami.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- CTA Banner -->
+      <div class="rh-cta-box">
+        <div>
+          <h2>Perlu Klaim Garansi atau Servis Berkala?</h2>
+          <p>Tim kami siap membantu pengecekan perangkat Anda dengan cepat dan transparan.</p>
+        </div>
+        <a href="https://wa.me/6285151993382?text=Halo%20RE%20Hearing%20Solutions,%20saya%20ingin%20konsultasi%20terkait%20garansi%20atau%20servis%20perangkat." target="_blank" rel="noopener" class="rh-btn rh-btn-white">Hubungi Tim via WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOMBOL WHATSAPP MENGAMBANG -->
+  <a href="https://wa.me/6285151993382?text=Halo%20RE%20Hearing%20Solutions,%20saya%20ingin%20konsultasi." target="_blank" rel="noopener" class="rh-wa-float" aria-label="Konsultasi via WhatsApp">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.531.078-1.203.109-1.938-.125-.453-.141-1.031-.328-1.766-.641-3.094-1.328-5.109-4.453-5.266-4.656-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .406.016.594.016.188 0 .438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.422-.469.563-.156.156-.328.328-.141.656.188.328.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.625 1.609.328.156.516.125.703-.094.188-.219.813-.953 1.031-1.281.219-.328.438-.266.734-.156.297.109 1.891.891 2.219 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z"/>
+    </svg>
+    <span class="rh-wa-text">Konsultasi WhatsApp</span>
+  </a>
+</div>

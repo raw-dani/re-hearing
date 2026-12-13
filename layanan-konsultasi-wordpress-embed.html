@@ -1,0 +1,601 @@
+<!-- ==========================================================================
+  RE HEARING SOLUTIONS — HALAMAN LAYANAN & KONSULTASI (WORDPRESS EMBED READY)
+  Tanpa <header> & <footer>. Siap ditempel ke Custom HTML / Elementor HTML.
+========================================================================== -->
+
+<div id="rh-layanan-wrapper">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+    #rh-layanan-wrapper {
+      --rh-green-dark: #063b1f;
+      --rh-green-primary: #0d6e3a;
+      --rh-green-bright: #159922;
+      --rh-teal-accent: #0d6e52;
+      --rh-mint-bg: #f3faf5;
+      --rh-mint-soft: #e6f5eb;
+      --rh-white: #ffffff;
+      --rh-text-main: #1a2920;
+      --rh-text-muted: #4b5e53;
+      --rh-border: #d7e8dc;
+      --rh-shadow-sm: 0 4px 16px rgba(6, 59, 31, 0.06);
+      --rh-shadow-md: 0 12px 32px rgba(6, 59, 31, 0.10);
+      --rh-radius-md: 14px;
+      --rh-radius-lg: 20px;
+
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: var(--rh-text-main);
+      line-height: 1.65;
+      background-color: var(--rh-white);
+      overflow-x: hidden;
+    }
+
+    #rh-layanan-wrapper *,
+    #rh-layanan-wrapper *::before,
+    #rh-layanan-wrapper *::after {
+      box-sizing: border-box;
+    }
+
+    #rh-layanan-wrapper a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .rh-container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .rh-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background-color: var(--rh-mint-soft);
+      color: var(--rh-green-dark);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .rh-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 10px;
+      font-size: 14.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.22s ease;
+      border: 2px solid transparent;
+    }
+
+    .rh-btn-primary {
+      background: linear-gradient(135deg, var(--rh-green-primary) 0%, var(--rh-green-bright) 100%);
+      color: var(--rh-white) !important;
+      box-shadow: 0 6px 18px rgba(21, 153, 34, 0.24);
+    }
+
+    .rh-btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(21, 153, 34, 0.32);
+    }
+
+    .rh-btn-white {
+      background-color: var(--rh-white);
+      color: var(--rh-green-dark) !important;
+      white-space: nowrap;
+    }
+
+    .rh-btn-white:hover {
+      background-color: var(--rh-mint-soft);
+      transform: translateY(-2px);
+    }
+
+    /* Hero */
+    .rh-layanan-hero {
+      padding: 64px 0 48px;
+      background: radial-gradient(circle at top right, #e6f6ec 0%, #ffffff 60%);
+      text-align: center;
+    }
+
+    .rh-layanan-hero h1 {
+      font-size: clamp(30px, 3.8vw, 42px);
+      font-weight: 800;
+      color: var(--rh-green-dark);
+      margin: 0 0 16px;
+      line-height: 1.2;
+    }
+
+    .rh-layanan-hero p {
+      font-size: 16.5px;
+      color: var(--rh-text-muted);
+      max-width: 720px;
+      margin: 0 auto 28px;
+    }
+
+    /* Channel Legend */
+    .rh-channel-legend {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 8px;
+    }
+
+    .rh-channel-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      border: 1px solid var(--rh-border);
+      background: var(--rh-white);
+      color: var(--rh-green-dark);
+    }
+
+    .rh-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .rh-tag-online {
+      background: #e6f5eb;
+      color: #0d6e3a;
+    }
+
+    .rh-tag-lokasi {
+      background: #e3f2f0;
+      color: #0d6e52;
+    }
+
+    .rh-tag-mitra {
+      background: #eef4f0;
+      color: #063b1f;
+    }
+
+    /* Services Grid */
+    .rh-layanan-section {
+      padding: 56px 0;
+      background-color: var(--rh-mint-bg);
+    }
+
+    .rh-services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .rh-service-card {
+      background: var(--rh-white);
+      border: 1px solid var(--rh-border);
+      border-radius: var(--rh-radius-md);
+      padding: 26px;
+      box-shadow: var(--rh-shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .rh-service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--rh-shadow-md);
+    }
+
+    .rh-service-icon {
+      width: 50px;
+      height: 50px;
+      border-radius: 12px;
+      background: var(--rh-mint-soft);
+      color: var(--rh-green-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+    }
+
+    .rh-service-card h2 {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--rh-green-dark);
+      margin: 0 0 8px;
+    }
+
+    .rh-service-card p {
+      font-size: 14.5px;
+      color: var(--rh-text-muted);
+      margin: 0 0 18px;
+      flex-grow: 1;
+    }
+
+    .rh-service-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 14px;
+      border-top: 1px solid var(--rh-border);
+    }
+
+    /* CTA Banner */
+    .rh-cta-section {
+      padding: 64px 0;
+    }
+
+    .rh-cta-box {
+      background: linear-gradient(135deg, var(--rh-green-dark) 0%, var(--rh-teal-accent) 100%);
+      color: var(--rh-white);
+      border-radius: var(--rh-radius-lg);
+      padding: 44px 40px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      box-shadow: var(--rh-shadow-md);
+    }
+
+    .rh-cta-box h2 {
+      font-size: clamp(24px, 3vw, 32px);
+      font-weight: 800;
+      margin: 0 0 10px;
+      color: var(--rh-white);
+    }
+
+    .rh-cta-box p {
+      margin: 0;
+      font-size: 15.5px;
+      opacity: 0.92;
+      max-width: 600px;
+    }
+
+    /* Floating WhatsApp */
+    .rh-wa-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 9999;
+      background-color: #25d366;
+      color: #ffffff !important;
+      padding: 13px 20px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.38);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .rh-wa-float:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px rgba(37, 211, 102, 0.48);
+    }
+
+    @media (max-width: 992px) {
+      .rh-services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .rh-services-grid {
+        grid-template-columns: 1fr;
+      }
+      .rh-cta-box {
+        padding: 30px 24px;
+      }
+      .rh-wa-float span.rh-wa-text {
+        display: none;
+      }
+      .rh-wa-float {
+        padding: 14px;
+      }
+    }
+
+    /* Online Consultation Scheduler */
+    .rh-consult-box {
+      margin-top: 36px;
+      background: var(--rh-white);
+      border: 1px solid var(--rh-border);
+      border-radius: var(--rh-radius-lg);
+      padding: 36px;
+      box-shadow: var(--rh-shadow-md);
+    }
+
+    .rh-consult-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin: 20px 0;
+    }
+
+    .rh-consult-label {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--rh-green-dark);
+      margin-bottom: 6px;
+    }
+
+    .rh-consult-input {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1px solid var(--rh-border);
+      border-radius: 10px;
+      font-size: 14px;
+      font-family: inherit;
+      color: var(--rh-text-main);
+      background: var(--rh-mint-bg);
+    }
+
+    @media (max-width: 992px) {
+      .rh-consult-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .rh-consult-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+
+  <!-- HERO -->
+  <section class="rh-layanan-hero">
+    <div class="rh-container">
+      <div class="rh-badge">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+        Layanan &amp; Konsultasi Terpadu
+      </div>
+      <h1>Pendampingan Menyeluruh untuk Setiap Langkah Pendengaran Anda</h1>
+      <p>
+        Di RE Hearing Solutions, kami memastikan Anda mendapatkan layanan yang jelas, transparan, dan mudah diakses&mdash;baik secara online, langsung di lokasi, maupun melalui jaringan mitra profesional kami.
+      </p>
+
+      <div class="rh-channel-legend">
+        <span class="rh-channel-pill"><span class="rh-tag rh-tag-online">Online</span> Konsultasi Jarak Jauh</span>
+        <span class="rh-channel-pill"><span class="rh-tag rh-tag-lokasi">Di Lokasi</span> Klinik / Gerai RE Hearing</span>
+        <span class="rh-channel-pill"><span class="rh-tag rh-tag-mitra">Mitra Profesional</span> Audiolog &amp; Klinik Rekanan</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- DAFTAR 7 LAYANAN -->
+  <section class="rh-layanan-section">
+    <div class="rh-container">
+      <div class="rh-services-grid">
+        <!-- 1. Konsultasi -->
+        <div class="rh-service-card">
+          <div class="rh-service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <h2>1. Konsultasi</h2>
+          <p>Membantu menentukan kebutuhan pelanggan secara personal&mdash;mulai dari memahami keluhan harian, gaya hidup, hingga rekomendasi tipe perangkat yang paling sesuai.</p>
+          <div class="rh-service-tags">
+            <span class="rh-tag rh-tag-online">Online (WhatsApp/Video)</span>
+            <span class="rh-tag rh-tag-lokasi">Di Lokasi</span>
+          </div>
+        </div>
+
+        <!-- 2. Tes Pendengaran -->
+        <div class="rh-service-card">
+          <div class="rh-service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8.5a6.5 6.5 0 1 1 13 0c0 6-6 6-6 10a3.5 3.5 0 1 1-7 0"/><path d="M15 8.5a2.5 2.5 0 0 0-5 0v1a2 2 0 1 1 0 4"/></svg>
+          </div>
+          <h2>2. Tes Pendengaran</h2>
+          <p>Pemeriksaan fungsi pendengaran oleh tenaga profesional untuk memetakan tingkat dan jenis gangguan pendengaran secara akurat sebelum memilih perangkat.</p>
+          <div class="rh-service-tags">
+            <span class="rh-tag rh-tag-lokasi">Di Lokasi</span>
+            <span class="rh-tag rh-tag-mitra">Mitra Profesional</span>
+          </div>
+        </div>
+
+        <!-- 3. Product Trial -->
+        <div class="rh-service-card">
+          <div class="rh-service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></svg>
+          </div>
+          <h2>3. Product Trial</h2>
+          <p>Kesempatan mencoba langsung alat bantu dengar (jika unit tersedia) agar Anda dapat merasakan kenyamanan fisik dan kejernihan suaranya sebelum memutuskan.</p>
+          <div class="rh-service-tags">
+            <span class="rh-tag rh-tag-lokasi">Di Lokasi</span>
+          </div>
+        </div>
+
+        <!-- 4. Hearing Aid Fitting -->
+        <div class="rh-service-card">
+          <div class="rh-service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="4" y1="21" y2="14"/><line x1="4" x2="4" y1="10" y2="3"/><line x1="12" x2="12" y1="21" y2="12"/><line x1="12" x2="12" y1="8" y2="3"/><line x1="20" x2="20" y1="21" y2="16"/><line x1="20" x2="20" y1="12" y2="3"/><line x1="2" x2="6" y1="14" y2="14"/><line x1="10" x2="14" y1="8" y2="8"/><line x1="18" x2="22" y1="16" y2="16"/></svg>
+          </div>
+          <h2>4. Hearing Aid Fitting</h2>
+          <p>Pengaturan dan kalibrasi perangkat sesuai hasil tes pendengaran serta kenyamanan telinga Anda agar suara terdengar natural dan tidak menyakitkan.</p>
+          <div class="rh-service-tags">
+            <span class="rh-tag rh-tag-lokasi">Di Lokasi</span>
+            <span class="rh-tag rh-tag-mitra">Mitra Profesional</span>
+          </div>
+        </div>
+
+        <!-- 5. Maintenance -->
+        <div class="rh-service-card">
+          <div class="rh-service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
+          </div>
+          <h2>5. Maintenance</h2>
+          <p>Layanan pembersihan mendalam, pengecekan kelembapan, dan perawatan berkala untuk menjaga performa suara tetap jernih serta memperpanjang usia perangkat.</p>
+          <div class="rh-service-tags">
+            <span class="rh-tag rh-tag-lokasi">Di Lokasi</span>
+            <span class="rh-tag rh-tag-online">Panduan Online</span>
+          </div>
+        </div>
+
+        <!-- 6. Repair Service -->
+        <div class="rh-service-card">
+          <div class="rh-service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <h2>6. Repair Service</h2>
+          <p>Penanganan dan perbaikan perangkat apabila terjadi kendala teknis, penggantian komponen, atau kerusakan fisik dengan suku cadang resmi.</p>
+          <div class="rh-service-tags">
+            <span class="rh-tag rh-tag-lokasi">Di Lokasi</span>
+            <span class="rh-tag rh-tag-mitra">Pusat Servis Mitra</span>
+          </div>
+        </div>
+
+        <!-- 7. After Sales -->
+        <div class="rh-service-card">
+          <div class="rh-service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+          </div>
+          <h2>7. After Sales</h2>
+          <p>Pendampingan berkelanjutan setelah pembelian, termasuk konsultasi masa adaptasi, penyesuaian ulang suara, dan klaim garansi resmi.</p>
+          <div class="rh-service-tags">
+            <span class="rh-tag rh-tag-online">Online</span>
+            <span class="rh-tag rh-tag-lokasi">Di Lokasi</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ONLINE HEARING CONSULTATION SCHEDULER -->
+      <div class="rh-consult-box">
+        <div class="rh-badge" style="margin-bottom:10px;">Jadwal Online</div>
+        <h2 style="font-size:clamp(22px, 2.8vw, 28px); font-weight:800; color:var(--rh-green-dark); margin:0 0 8px;">Online Hearing Consultation</h2>
+        <p style="margin:0; font-size:15px; color:var(--rh-text-muted);">
+          Pilih metode konsultasi (WhatsApp atau Video Call) dan tentukan jadwal yang nyaman untuk berdiskusi langsung dengan tenaga profesional kami.
+        </p>
+
+        <form id="rh-online-consult-form">
+          <div class="rh-consult-grid">
+            <div>
+              <label class="rh-consult-label" for="rh-oc-name">Nama Lengkap</label>
+              <input type="text" id="rh-oc-name" class="rh-consult-input" placeholder="Contoh: Ibu Sari" required />
+            </div>
+            <div>
+              <label class="rh-consult-label" for="rh-oc-method">Metode Konsultasi</label>
+              <select id="rh-oc-method" class="rh-consult-input">
+                <option value="Video Call dengan Tenaga Profesional">Video Call (Tenaga Profesional)</option>
+                <option value="WhatsApp Chat / Telepon">WhatsApp Chat / Telepon</option>
+              </select>
+            </div>
+            <div>
+              <label class="rh-consult-label" for="rh-oc-date">Pilih Tanggal</label>
+              <input type="date" id="rh-oc-date" class="rh-consult-input" required />
+            </div>
+            <div>
+              <label class="rh-consult-label" for="rh-oc-time">Pilih Sesi Waktu</label>
+              <select id="rh-oc-time" class="rh-consult-input">
+                <option value="Pagi (09.00 - 12.00 WIB)">Pagi (09.00 - 12.00 WIB)</option>
+                <option value="Siang (13.00 - 15.00 WIB)">Siang (13.00 - 15.00 WIB)</option>
+                <option value="Sore (15.00 - 17.00 WIB)">Sore (15.00 - 17.00 WIB)</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" class="rh-btn rh-btn-primary">Buat Jadwal Konsultasi via WhatsApp</button>
+        </form>
+      </div>
+
+      <!-- AFTER SALES SUPPORT FORM -->
+      <div class="rh-consult-box" style="margin-top:28px;">
+        <div class="rh-badge" style="margin-bottom:10px;">Layanan Purna Jual</div>
+        <h2 style="font-size:clamp(22px, 2.8vw, 28px); font-weight:800; color:var(--rh-green-dark); margin:0 0 8px;">After Sales Support</h2>
+        <p style="margin:0; font-size:15px; color:var(--rh-text-muted);">
+          Lakukan registrasi garansi resmi, ajukan servis/maintenance berkala, atau konsultasikan penggunaan perangkat Anda setelah pembelian.
+        </p>
+
+        <form id="rh-after-sales-form">
+          <div class="rh-consult-grid">
+            <div>
+              <label class="rh-consult-label" for="rh-as-name">Nama Lengkap</label>
+              <input type="text" id="rh-as-name" class="rh-consult-input" placeholder="Contoh: Bapak Hendra" required />
+            </div>
+            <div>
+              <label class="rh-consult-label" for="rh-as-type">Jenis Layanan</label>
+              <select id="rh-as-type" class="rh-consult-input">
+                <option value="Registrasi Garansi Resmi">Registrasi Garansi Resmi</option>
+                <option value="Pengajuan Servis / Maintenance">Pengajuan Servis / Maintenance</option>
+                <option value="Konsultasi Penggunaan / Fitting Ulang">Konsultasi Penggunaan / Fitting Ulang</option>
+              </select>
+            </div>
+            <div>
+              <label class="rh-consult-label" for="rh-as-product">Tipe / Seri Produk</label>
+              <input type="text" id="rh-as-product" class="rh-consult-input" placeholder="Contoh: RE-Clear RIC Pro" required />
+            </div>
+            <div>
+              <label class="rh-consult-label" for="rh-as-note">Keterangan / Kendala</label>
+              <input type="text" id="rh-as-note" class="rh-consult-input" placeholder="Tanggal beli / keluhan singkat" />
+            </div>
+          </div>
+          <button type="submit" class="rh-btn rh-btn-primary">Kirim Pengajuan via WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="rh-cta-section">
+    <div class="rh-container">
+      <div class="rh-cta-box">
+        <div>
+          <h2>Siap Menjadwalkan Konsultasi atau Pemeriksaan?</h2>
+          <p>Tim kami siap membantu Anda memilih layanan yang paling sesuai&mdash;mulai dari tanya jawab ringan via WhatsApp hingga penjadwalan kunjungan di lokasi.</p>
+        </div>
+        <a href="https://wa.me/6285151993382?text=Halo%20RE%20Hearing%20Solutions,%20saya%20ingin%20menjadwalkan%20layanan%20konsultasi." target="_blank" rel="noopener" class="rh-btn rh-btn-white">Jadwalkan via WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOMBOL WHATSAPP MENGAMBANG -->
+  <a href="https://wa.me/6285151993382?text=Halo%20RE%20Hearing%20Solutions,%20saya%20ingin%20konsultasi%20layanan." target="_blank" rel="noopener" class="rh-wa-float" aria-label="Konsultasi via WhatsApp">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.531.078-1.203.109-1.938-.125-.453-.141-1.031-.328-1.766-.641-3.094-1.328-5.109-4.453-5.266-4.656-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .406.016.594.016.188 0 .438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.422-.469.563-.156.156-.328.328-.141.656.188.328.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.625 1.609.328.156.516.125.703-.094.188-.219.813-.953 1.031-1.281.219-.328.438-.266.734-.156.297.109 1.891.891 2.219 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z"/>
+    </svg>
+    <span class="rh-wa-text">Konsultasi WhatsApp</span>
+  </a>
+
+  <script>
+    (function () {
+      var form = document.getElementById('rh-online-consult-form');
+      if (!form) return;
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = document.getElementById('rh-oc-name').value.trim();
+        var method = document.getElementById('rh-oc-method').value;
+        var date = document.getElementById('rh-oc-date').value;
+        var time = document.getElementById('rh-oc-time').value;
+        var msg = 'Halo RE Hearing Solutions, saya ingin membuat jadwal Online Hearing Consultation:%0A- Nama: ' + encodeURIComponent(name) +
+                  '%0A- Metode: ' + encodeURIComponent(method) +
+                  '%0A- Tanggal: ' + encodeURIComponent(date) +
+                  '%0A- Sesi: ' + encodeURIComponent(time);
+        window.open('https://wa.me/6285151993382?text=' + msg, '_blank', 'noopener');
+      });
+
+      var asForm = document.getElementById('rh-after-sales-form');
+      if (!asForm) return;
+      asForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = document.getElementById('rh-as-name').value.trim();
+        var type = document.getElementById('rh-as-type').value;
+        var product = document.getElementById('rh-as-product').value.trim();
+        var note = document.getElementById('rh-as-note').value.trim();
+        var msg = 'Halo RE Hearing Solutions, saya ingin mengajukan After Sales Support:%0A- Nama: ' + encodeURIComponent(name) +
+                  '%0A- Layanan: ' + encodeURIComponent(type) +
+                  '%0A- Produk: ' + encodeURIComponent(product) +
+                  (note ? '%0A- Keterangan: ' + encodeURIComponent(note) : '');
+        window.open('https://wa.me/6285151993382?text=' + msg, '_blank', 'noopener');
+      });
+    })();
+  </script>
+</div>

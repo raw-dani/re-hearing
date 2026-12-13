@@ -1,0 +1,927 @@
+<!-- ==========================================================================
+  RE HEARING SOLUTIONS — HOME PAGE CONTENT (WORDPRESS EMBED READY)
+  Tanpa <header> & <footer>. Siap ditempel ke Custom HTML / Elementor HTML.
+  Catatan: Ganti URL gambar `hero-hearing-aid.png` dengan URL Media Library WordPress Anda.
+========================================================================== -->
+
+<div id="rh-home-wrapper">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+    #rh-home-wrapper {
+      --rh-green-dark: #063b1f;
+      --rh-green-primary: #0d6e3a;
+      --rh-green-bright: #159922;
+      --rh-teal-accent: #0d6e52;
+      --rh-mint-bg: #f3faf5;
+      --rh-mint-soft: #e6f5eb;
+      --rh-white: #ffffff;
+      --rh-text-main: #1a2920;
+      --rh-text-muted: #4b5e53;
+      --rh-border: #d7e8dc;
+      --rh-shadow-sm: 0 4px 16px rgba(6, 59, 31, 0.06);
+      --rh-shadow-md: 0 12px 32px rgba(6, 59, 31, 0.10);
+      --rh-radius-md: 14px;
+      --rh-radius-lg: 22px;
+
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: var(--rh-text-main);
+      line-height: 1.65;
+      background-color: var(--rh-white);
+      overflow-x: hidden;
+    }
+
+    #rh-home-wrapper *,
+    #rh-home-wrapper *::before,
+    #rh-home-wrapper *::after {
+      box-sizing: border-box;
+    }
+
+    #rh-home-wrapper a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    #rh-home-wrapper img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .rh-container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .rh-section {
+      padding: 72px 0;
+    }
+
+    .rh-section-mint {
+      background-color: var(--rh-mint-bg);
+    }
+
+    .rh-section-dark {
+      background: linear-gradient(135deg, var(--rh-green-dark) 0%, var(--rh-teal-accent) 100%);
+      color: var(--rh-white);
+    }
+
+    .rh-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background-color: var(--rh-mint-soft);
+      color: var(--rh-green-dark);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 16px;
+    }
+
+    .rh-section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 48px;
+    }
+
+    .rh-section-header h2 {
+      font-size: clamp(26px, 3.2vw, 36px);
+      font-weight: 800;
+      color: var(--rh-green-dark);
+      margin: 0 0 12px;
+      line-height: 1.25;
+    }
+
+    .rh-section-header p {
+      font-size: 16px;
+      color: var(--rh-text-muted);
+      margin: 0;
+    }
+
+    /* Buttons */
+    .rh-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 26px;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.22s ease;
+      border: 2px solid transparent;
+    }
+
+    .rh-btn-primary {
+      background: linear-gradient(135deg, var(--rh-green-primary) 0%, var(--rh-green-bright) 100%);
+      color: var(--rh-white) !important;
+      box-shadow: 0 6px 18px rgba(21, 153, 34, 0.25);
+    }
+
+    .rh-btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(21, 153, 34, 0.32);
+    }
+
+    .rh-btn-outline {
+      background-color: var(--rh-white);
+      color: var(--rh-green-dark) !important;
+      border-color: var(--rh-green-primary);
+    }
+
+    .rh-btn-outline:hover {
+      background-color: var(--rh-mint-soft);
+      transform: translateY(-2px);
+    }
+
+    .rh-btn-white {
+      background-color: var(--rh-white);
+      color: var(--rh-green-dark) !important;
+    }
+
+    .rh-btn-white:hover {
+      background-color: var(--rh-mint-soft);
+      transform: translateY(-2px);
+    }
+
+    /* 1. Hero Section */
+    .rh-hero {
+      padding: 64px 0 72px;
+      background: radial-gradient(circle at top right, #e6f6ec 0%, #ffffff 55%);
+    }
+
+    .rh-hero-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .rh-hero h1 {
+      font-size: clamp(32px, 4vw, 46px);
+      font-weight: 800;
+      color: var(--rh-green-dark);
+      line-height: 1.18;
+      margin: 0 0 18px;
+    }
+
+    .rh-hero-desc {
+      font-size: 17px;
+      color: var(--rh-text-muted);
+      margin: 0 0 28px;
+      max-width: 560px;
+    }
+
+    .rh-hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+
+    .rh-hero-trust {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      padding-top: 20px;
+      border-top: 1px solid var(--rh-border);
+      font-size: 14px;
+      color: var(--rh-text-muted);
+      font-weight: 600;
+    }
+
+    .rh-hero-trust span {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .rh-hero-media {
+      position: relative;
+    }
+
+    .rh-hero-img-wrap {
+      border-radius: var(--rh-radius-lg);
+      overflow: hidden;
+      box-shadow: var(--rh-shadow-md);
+      border: 4px solid var(--rh-white);
+      aspect-ratio: 4 / 3;
+      background-color: var(--rh-mint-soft);
+    }
+
+    .rh-hero-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .rh-hero-float-card {
+      position: absolute;
+      bottom: -18px;
+      left: -18px;
+      background: var(--rh-white);
+      padding: 14px 18px;
+      border-radius: 14px;
+      box-shadow: var(--rh-shadow-md);
+      border: 1px solid var(--rh-border);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      max-width: 270px;
+    }
+
+    .rh-hero-float-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: var(--rh-mint-soft);
+      color: var(--rh-green-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+
+    /* Grids */
+    .rh-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .rh-grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+    }
+
+    .rh-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+    }
+
+    /* Cards */
+    .rh-card {
+      background: var(--rh-white);
+      border: 1px solid var(--rh-border);
+      border-radius: var(--rh-radius-md);
+      padding: 24px;
+      box-shadow: var(--rh-shadow-sm);
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .rh-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--rh-shadow-md);
+    }
+
+    /* 4. Produk Unggulan */
+    .rh-product-badge {
+      align-self: flex-start;
+      background: var(--rh-green-bright);
+      color: var(--rh-white);
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 14px;
+    }
+
+    .rh-product-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      background: var(--rh-mint-soft);
+      color: var(--rh-green-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      margin-bottom: 16px;
+    }
+
+    .rh-card h3 {
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--rh-green-dark);
+      margin: 0 0 8px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .rh-inline-icon {
+      width: 22px;
+      height: 22px;
+      color: var(--rh-green-primary);
+      flex-shrink: 0;
+    }
+
+    .rh-card p {
+      font-size: 14px;
+      color: var(--rh-text-muted);
+      margin: 0 0 16px;
+    }
+
+    .rh-spec-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 20px;
+      font-size: 13.5px;
+      color: var(--rh-text-main);
+    }
+
+    .rh-spec-list li {
+      padding: 4px 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .rh-price {
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px solid var(--rh-border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .rh-price-val {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--rh-green-primary);
+    }
+
+    .rh-price-label {
+      display: block;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--rh-text-muted);
+    }
+
+    /* 7. Proses */
+    .rh-step-num {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--rh-green-primary);
+      color: var(--rh-white);
+      font-weight: 800;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+    }
+
+    /* 8. Testimoni */
+    .rh-quote {
+      font-style: italic;
+      color: var(--rh-text-main);
+      margin-bottom: 18px !important;
+      font-size: 15px !important;
+    }
+
+    .rh-author {
+      margin-top: auto;
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--rh-green-dark);
+    }
+
+    .rh-author span {
+      display: block;
+      font-weight: 500;
+      font-size: 12.5px;
+      color: var(--rh-text-muted);
+    }
+
+    /* 9. Garansi Banner */
+    .rh-warranty-box {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .rh-warranty-list {
+      list-style: none;
+      padding: 0;
+      margin: 20px 0 0;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    .rh-warranty-list li {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 14px 16px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    /* 11. Floating WhatsApp */
+    .rh-wa-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 9999;
+      background-color: #25d366;
+      color: #ffffff !important;
+      padding: 13px 20px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.38);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .rh-wa-float:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px rgba(37, 211, 102, 0.48);
+    }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+
+      .rh-hero-grid,
+      .rh-warranty-box {
+        grid-template-columns: 1fr;
+      }
+
+      .rh-grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .rh-grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .rh-hero-float-card {
+        left: 12px;
+        bottom: 12px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .rh-section {
+        padding: 52px 0;
+      }
+
+      .rh-grid-4,
+      .rh-grid-3,
+      .rh-grid-2,
+      .rh-warranty-list {
+        grid-template-columns: 1fr;
+      }
+
+      .rh-hero-actions .rh-btn {
+        width: 100%;
+      }
+
+      .rh-wa-float span.rh-wa-text {
+        display: none;
+      }
+
+      .rh-wa-float {
+        padding: 14px;
+      }
+    }
+  </style>
+
+  <!-- 1, 2, 3. HERO SECTION -->
+  <section class="rh-hero">
+    <div class="rh-container">
+      <div class="rh-hero-grid">
+        <div>
+          <div class="rh-badge">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              <path d="m9 12 2 2 4-4" />
+            </svg>
+            Hearing Care Partner Terpercaya Anda
+          </div>
+          <h1>Dengarkan Lebih Jelas, Nikmati Hidup Lebih Bermakna.</h1>
+          <p class="rh-hero-desc">
+            Temukan solusi alat bantu dengar yang sesuai dengan kebutuhan Anda. Kami siap mendampingi setiap langkah
+            untuk membantu Anda kembali menikmati percakapan dan momen berharga bersama orang tercinta.
+          </p>
+          <div class="rh-hero-actions">
+            <a href="#rh-produk" class="rh-btn rh-btn-primary">Lihat Produk</a>
+            <a href="https://wa.me/6285151993382?text=Halo%20RE%20Hearing%20Solutions,%20saya%20ingin%20konsultasi%20alat%20bantu%20dengar."
+              target="_blank" rel="noopener" class="rh-btn rh-btn-outline">Konsultasi Sekarang</a>
+          </div>
+          <div class="rh-hero-trust">
+            <span>✓ Konsultasi Audiologi Gratis</span>
+            <span>✓ Garansi Resmi &amp; Purna Jual</span>
+            <span>✓ Transparansi Harga</span>
+          </div>
+        </div>
+
+        <div class="rh-hero-media">
+          <div class="rh-hero-img-wrap">
+            <!-- Ganti src di bawah dengan URL gambar dari Media Library WordPress Anda -->
+            <img src="https://re-hearing.web.id/wp-content/uploads/2026/12/hero-hearing-aid.jpg"
+              alt="Pengguna alat bantu dengar menikmati percakapan hangat bersama keluarga" />
+          </div>
+          <div class="rh-hero-float-card">
+            <div class="rh-hero-float-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+              </svg>
+            </div>
+            <div>
+              <strong style="display:block; font-size:14px; color:#063b1f;">Pendampingan Penuh</strong>
+              <span style="font-size:12.5px; color:#4b5e53;">Dari evaluasi hingga penyesuaian nyaman</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. PRODUK UNGGULAN / BEST SELLER -->
+  <section id="rh-produk" class="rh-section rh-section-mint">
+    <div class="rh-container">
+      <div class="rh-section-header">
+        <div class="rh-badge">Pilihan Terbaik</div>
+        <h2>Produk Unggulan &amp; Best Seller</h2>
+        <p>Setiap perangkat dipilih berdasarkan kejernihan suara, kenyamanan pemakaian harian, dan keandalan jangka
+          panjang.</p>
+      </div>
+
+      <div class="rh-grid-3">
+        <div class="rh-card">
+          <span class="rh-product-badge">Best Seller</span>
+          <div class="rh-product-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3" />
+            </svg>
+          </div>
+          <h3>RE-Clear RIC Pro</h3>
+          <p>Alat bantu dengar Receiver-in-Canal yang ringan, nyaris tak terlihat, dengan peredam bising otomatis untuk
+            percakapan di tempat ramai.</p>
+          <ul class="rh-spec-list">
+            <li>✓ Baterai isi ulang (tahan 24 jam)</li>
+            <li>✓ Koneksi Bluetooth ke smartphone</li>
+            <li>✓ Tahan percikan air &amp; keringat (IP68)</li>
+          </ul>
+          <div class="rh-price">
+            <div>
+              <span class="rh-price-label">Kategori Kelas</span>
+              <span class="rh-price-val">Premium</span>
+            </div>
+            <a href="https://wa.me/6285151993382?text=Halo,%20saya%20tertarik%20dengan%20RE-Clear%20RIC%20Pro"
+              target="_blank" rel="noopener" class="rh-btn rh-btn-outline"
+              style="padding:10px 16px; font-size:13px;">Tanya Produk</a>
+          </div>
+        </div>
+
+        <div class="rh-card">
+          <span class="rh-product-badge">Favorit Keluarga</span>
+          <div class="rh-product-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+              <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+              <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+            </svg>
+          </div>
+          <h3>RE-Comfort BTE Plus</h3>
+          <p>Model Behind-the-Ear yang kokoh dan mudah dioperasikan, ideal untuk lansia dengan gangguan dengar ringan
+            hingga berat.</p>
+          <ul class="rh-spec-list">
+            <li>✓ Tombol kontrol besar &amp; mudah diraba</li>
+            <li>✓ Suara jernih &amp; minim feedback (siulan)</li>
+            <li>✓ Nyaman dipakai seharian</li>
+          </ul>
+          <div class="rh-price">
+            <div>
+              <span class="rh-price-label">Kategori Kelas</span>
+              <span class="rh-price-val">Basic</span>
+            </div>
+            <a href="https://wa.me/6285151993382?text=Halo,%20saya%20tertarik%20dengan%20RE-Comfort%20BTE%20Plus"
+              target="_blank" rel="noopener" class="rh-btn rh-btn-outline"
+              style="padding:10px 16px; font-size:13px;">Tanya Produk</a>
+          </div>
+        </div>
+
+        <div class="rh-card">
+          <span class="rh-product-badge">Desain Minimalis</span>
+          <div class="rh-product-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z" />
+            </svg>
+          </div>
+          <h3>RE-Invisible CIC</h3>
+          <p>Masuk ke dalam saluran telinga sehingga sangat diskret. Cocok bagi Anda yang aktif bekerja dan mengutamakan
+            estetika.</p>
+          <ul class="rh-spec-list">
+            <li>✓ Ukuran super kecil &amp; tersembunyi</li>
+            <li>✓ Fokus suara percakapan depan</li>
+            <li>✓ Custom-fit sesuai bentuk telinga</li>
+          </ul>
+          <div class="rh-price">
+            <div>
+              <span class="rh-price-label">Kategori Kelas</span>
+              <span class="rh-price-val">Standard</span>
+            </div>
+            <a href="https://wa.me/6285151993382?text=Halo,%20saya%20tertarik%20dengan%20RE-Invisible%20CIC"
+              target="_blank" rel="noopener" class="rh-btn rh-btn-outline"
+              style="padding:10px 16px; font-size:13px;">Tanya Produk</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. KATEGORI ALAT BANTU DENGAR -->
+  <section class="rh-section">
+    <div class="rh-container">
+      <div class="rh-section-header">
+        <div class="rh-badge">Kategori Produk</div>
+        <h2>Temukan Tipe yang Paling Nyaman</h2>
+        <p>Setiap telinga dan gaya hidup unik. Kenali kategori alat bantu dengar yang kami sediakan.</p>
+      </div>
+
+      <div class="rh-grid-4">
+        <div class="rh-card">
+          <h3>BTE (Behind-The-Ear)</h3>
+          <p>Diletakkan di belakang telinga. Tangguh, bertenaga, dan cocok untuk berbagai tingkat gangguan pendengaran.
+          </p>
+        </div>
+        <div class="rh-card">
+          <h3>RIC (Receiver-In-Canal)</h3>
+          <p>Lebih ramping dan ringan dengan kualitas suara natural, ideal untuk aktivitas sosial dan profesional.</p>
+        </div>
+        <div class="rh-card">
+          <h3>ITE / CIC (In-The-Ear)</h3>
+          <p>Dibuat khusus mengikuti kontur liang telinga sehingga nyaris tidak terlihat dari luar.</p>
+        </div>
+        <div class="rh-card">
+          <h3>Rechargeable Series</h3>
+          <p>Praktis tanpa repot mengganti baterai kecil. Cukup isi daya semalam untuk pemakaian seharian.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. KEUNGGULAN RE HEARING SOLUTIONS -->
+  <section class="rh-section rh-section-mint">
+    <div class="rh-container">
+      <div class="rh-section-header">
+        <div class="rh-badge">Mengapa Memilih Kami</div>
+        <h2>Lebih dari Sekadar Toko, Kami Hearing Care Partner Anda</h2>
+        <p>Kami percaya Anda tidak hanya membeli perangkat, melainkan berinvestasi pada kualitas hidup dan kehangatan
+          komunikasi.</p>
+      </div>
+
+      <div class="rh-grid-2">
+        <div class="rh-card">
+          <h3><svg class="rh-inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+            </svg>Pendekatan Personal &amp; Edukatif</h3>
+          <p>Tim kami mendengarkan keluhan Anda terlebih dahulu, menjelaskan kondisi secara sederhana, dan tidak pernah
+            memaksakan produk yang tidak Anda butuhkan.</p>
+        </div>
+        <div class="rh-card">
+          <h3><svg class="rh-inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M12 16v-4" />
+              <path d="M12 8h.01" />
+            </svg>Transparansi Harga &amp; Spesifikasi</h3>
+          <p>Semua informasi fitur, tingkat kekuatan, dan biaya disampaikan secara terbuka sejak awal tanpa biaya
+            tersembunyi.</p>
+        </div>
+        <div class="rh-card">
+          <h3><svg class="rh-inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" x2="4" y1="21" y2="14" />
+              <line x1="4" x2="4" y1="10" y2="3" />
+              <line x1="12" x2="12" y1="21" y2="12" />
+              <line x1="12" x2="12" y1="8" y2="3" />
+              <line x1="20" x2="20" y1="21" y2="16" />
+              <line x1="20" x2="20" y1="12" y2="3" />
+              <line x1="2" x2="6" y1="14" y2="14" />
+              <line x1="10" x2="14" y1="8" y2="8" />
+              <line x1="18" x2="22" y1="16" y2="16" />
+            </svg>Penyesuaian (Fitting) yang Nyaman</h3>
+          <p>Alat bantu dengar disetel sesuai profil pendengaran Anda agar suara terdengar natural, tidak terlalu keras,
+            dan nyaman dipakai lama.</p>
+        </div>
+        <div class="rh-card">
+          <h3><svg class="rh-inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>Dukungan Purna Jual Berkelanjutan</h3>
+          <p>Hubungan kami tidak berhenti setelah pembelian. Kami siap membantu kalibrasi ulang, pembersihan, hingga
+            konsultasi lanjutan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. PROSES PEMBELIAN & KONSULTASI -->
+  <section id="rh-konsultasi" class="rh-section">
+    <div class="rh-container">
+      <div class="rh-section-header">
+        <div class="rh-badge">Langkah Mudah</div>
+        <h2>Proses Konsultasi &amp; Pembelian</h2>
+        <p>Empat langkah terarah untuk memastikan Anda mendapatkan alat bantu dengar yang tepat guna.</p>
+      </div>
+
+      <div class="rh-grid-4">
+        <div class="rh-card">
+          <div class="rh-step-num">1</div>
+          <h3>Konsultasi Awal</h3>
+          <p>Hubungi kami via WhatsApp untuk menceritakan kebutuhan pendengaran Anda atau orang tua Anda secara gratis.
+          </p>
+        </div>
+        <div class="rh-card">
+          <div class="rh-step-num">2</div>
+          <h3>Evaluasi &amp; Rekomendasi</h3>
+          <p>Kami bantu rekomendasikan 2–3 pilihan tipe terbaik sesuai hasil tes pendengaran, aktivitas, dan anggaran.
+          </p>
+        </div>
+        <div class="rh-card">
+          <div class="rh-step-num">3</div>
+          <h3>Fitting &amp; Uji Coba</h3>
+          <p>Penyetelan suara dan panduan pemakaian agar Anda langsung merasakan perbedaannya dengan nyaman.</p>
+        </div>
+        <div class="rh-card">
+          <div class="rh-step-num">4</div>
+          <h3>Pendampingan Purna Jual</h3>
+          <p>Dukungan garansi resmi, kontrol berkala, dan layanan perawatan agar perangkat selalu optimal.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. TESTIMONI PELANGGAN -->
+  <section class="rh-section rh-section-mint">
+    <div class="rh-container">
+      <div class="rh-section-header">
+        <div class="rh-badge">Kisah Nyata</div>
+        <h2>Mereka yang Kembali Menikmati Momen Berharga</h2>
+        <p>Kepercayaan pelanggan dan keluarga adalah bukti komitmen pelayanan kami.</p>
+      </div>
+
+      <div class="rh-grid-3">
+        <div class="rh-card">
+          <p class="rh-quote">"Ayah saya dulu sering diam saat kumpul keluarga karena susah menangkap percakapan.
+            Setelah dibantu RE Hearing Solutions memilih tipe BTE, beliau sekarang aktif mengobrol lagi dengan
+            cucu-cucunya."</p>
+          <div class="rh-author">Ibu Ratna Sari <span>Putri dari Pengguna RE-Comfort BTE</span></div>
+        </div>
+        <div class="rh-card">
+          <p class="rh-quote">"Pelayanannya sangat sabar dan edukatif. Saya dijelaskan detail perbedaan tiap tipe tanpa
+            merasa diburu-buru untuk membeli. Alatnya nyaman dan suaranya jernih."</p>
+          <div class="rh-author">Bapak Hendra Wijaya <span>Pengguna RE-Clear RIC Pro</span></div>
+        </div>
+        <div class="rh-card">
+          <p class="rh-quote">"Yang paling bikin tenang adalah layanan purna jualnya. Ketika perlu penyesuaian volume
+            setelah beberapa minggu, timnya langsung responsif membantu."</p>
+          <div class="rh-author">Ibu Dewi Kartika <span>Pengguna RE-Invisible CIC</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. INFORMASI GARANSI & LAYANAN PURNA JUAL -->
+  <section class="rh-section rh-section-dark">
+    <div class="rh-container">
+      <div class="rh-warranty-box">
+        <div>
+          <div class="rh-badge" style="background:rgba(255,255,255,0.16); color:#ffffff;">Jaminan Ketenangan</div>
+          <h2 style="font-size:clamp(26px, 3vw, 34px); margin:0 0 14px; color:#ffffff;">Garansi Resmi &amp; Layanan
+            Purna Jual Menyeluruh</h2>
+          <p style="margin:0 0 24px; opacity:0.92;">Kami memastikan investasi kesehatan pendengaran Anda terlindungi
+            dengan dukungan teknis yang mudah diakses.</p>
+          <a href="https://wa.me/6285151993382?text=Halo,%20saya%20ingin%20tanya%20tentang%20garansi%20dan%20layanan%20purna%20jual."
+            target="_blank" rel="noopener" class="rh-btn rh-btn-white">Tanya Layanan Purna Jual</a>
+        </div>
+        <ul class="rh-warranty-list">
+          <li>✓ Garansi Resmi Produk hingga 2–3 Tahun</li>
+          <li>✓ Gratis Pembersihan &amp; Kalibrasi Berkala</li>
+          <li>✓ Ketersediaan Suku Cadang &amp; Baterai Asli</li>
+          <li>✓ Konsultasi Adaptasi Pasca-Pembelian</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. ARTIKEL EDUKASI TERBARU -->
+  <section class="rh-section">
+    <div class="rh-container">
+      <div class="rh-section-header">
+        <div class="rh-badge">Edukasi Pendengaran</div>
+        <h2>Artikel Edukasi Terbaru</h2>
+        <p>Bekali diri dan keluarga dengan informasi akurat seputar kesehatan pendengaran.</p>
+      </div>
+
+      <div class="rh-grid-3" id="rh-home-blog-grid">
+        <div class="rh-card">
+          <span style="font-size:12px; font-weight:700; color:var(--rh-green-primary); margin-bottom:8px;">PANDUAN
+            KELUARGA</span>
+          <h3>5 Tanda Awal Orang Tua Membutuhkan Alat Bantu Dengar</h3>
+          <p>Sering meminta lawan bicara mengulang kalimat atau menaikkan volume TV terlalu keras bisa menjadi sinyal
+            awal.</p>
+          <a href="#" style="margin-top:auto; font-weight:700; font-size:14px; color:var(--rh-green-primary);">Baca
+            Selengkapnya →</a>
+        </div>
+        <div class="rh-card">
+          <span style="font-size:12px; font-weight:700; color:var(--rh-green-primary); margin-bottom:8px;">TIPS
+            PERAWATAN</span>
+          <h3>Cara Merawat Alat Bantu Dengar Agar Awet &amp; Bebas Lembap</h3>
+          <p>Langkah sederhana membersihkan perangkat setiap hari untuk menjaga kejernihan suara dan usia pakai.</p>
+          <a href="#" style="margin-top:auto; font-weight:700; font-size:14px; color:var(--rh-green-primary);">Baca
+            Selengkapnya →</a>
+        </div>
+        <div class="rh-card">
+          <span style="font-size:12px; font-weight:700; color:var(--rh-green-primary); margin-bottom:8px;">MEMILIH
+            PRODUK</span>
+          <h3>BTE vs RIC: Mana yang Lebih Cocok untuk Aktivitas Harian?</h3>
+          <p>Pahami perbedaan desain, kenyamanan, dan kebutuhan daya sebelum menentukan pilihan terbaik.</p>
+          <a href="#" style="margin-top:auto; font-weight:700; font-size:14px; color:var(--rh-green-primary);">Baca
+            Selengkapnya →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. TOMBOL WHATSAPP MENGAMBANG -->
+  <a href="https://wa.me/6285151993382?text=Halo%20RE%20Hearing%20Solutions,%20saya%20ingin%20konsultasi."
+    target="_blank" rel="noopener" class="rh-wa-float" aria-label="Konsultasi via WhatsApp">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path
+        d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.531.078-1.203.109-1.938-.125-.453-.141-1.031-.328-1.766-.641-3.094-1.328-5.109-4.453-5.266-4.656-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .406.016.594.016.188 0 .438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.422-.469.563-.156.156-.328.328-.141.656.188.328.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.625 1.609.328.156.516.125.703-.094.188-.219.813-.953 1.031-1.281.219-.328.438-.266.734-.156.297.109 1.891.891 2.219 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z" />
+    </svg>
+    <span class="rh-wa-text">Konsultasi WhatsApp</span>
+  </a>
+
+  <script>
+    (function () {
+      var grid = document.getElementById('rh-home-blog-grid');
+      if (!grid || typeof fetch !== 'function') return;
+
+      fetch('/wp-json/wp/v2/posts?per_page=3&_embed')
+        .then(function (res) {
+          if (!res.ok) throw new Error('WP REST API unavailable');
+          return res.json();
+        })
+        .then(function (posts) {
+          if (!Array.isArray(posts) || posts.length === 0) return;
+          grid.innerHTML = posts.map(function (post) {
+            var catName = 'EDUKASI PENDENGARAN';
+            try {
+              catName = (post._embedded['wp:term'][0][0].name || catName).toUpperCase();
+            } catch (e) { }
+            var excerpt = (post.excerpt && post.excerpt.rendered)
+              ? post.excerpt.rendered.replace(/<[^>]+>/g, '').slice(0, 120) + '...'
+              : '';
+            return (
+              '<div class="rh-card">' +
+              '<span style="font-size:12px; font-weight:700; color:var(--rh-green-primary); margin-bottom:8px;">' + catName + '</span>' +
+              '<h3>' + post.title.rendered + '</h3>' +
+              '<p>' + excerpt + '</p>' +
+              '<a href="' + post.link + '" style="margin-top:auto; font-weight:700; font-size:14px; color:var(--rh-green-primary);">Baca Selengkapnya &rarr;</a>' +
+              '</div>'
+            );
+          }).join('');
+        })
+        .catch(function () {
+          // Tetap tampilkan artikel bawaan jika belum terhubung ke WP live
+        });
+    })();
+  </script>
+</div>

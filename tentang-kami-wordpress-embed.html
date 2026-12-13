@@ -1,0 +1,541 @@
+<!-- ==========================================================================
+  RE HEARING SOLUTIONS — HALAMAN TENTANG KAMI (WORDPRESS EMBED READY)
+  Tanpa <header> & <footer>. Siap ditempel ke Custom HTML / Elementor HTML.
+  Catatan: Ganti placeholder foto tim, foto lokasi, legalitas, dan alamat sesuai data asli Anda.
+========================================================================== -->
+
+<div id="rh-about-wrapper">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+    #rh-about-wrapper {
+      --rh-green-dark: #063b1f;
+      --rh-green-primary: #0d6e3a;
+      --rh-green-bright: #159922;
+      --rh-teal-accent: #0d6e52;
+      --rh-mint-bg: #f3faf5;
+      --rh-mint-soft: #e6f5eb;
+      --rh-white: #ffffff;
+      --rh-text-main: #1a2920;
+      --rh-text-muted: #4b5e53;
+      --rh-border: #d7e8dc;
+      --rh-shadow-sm: 0 4px 16px rgba(6, 59, 31, 0.06);
+      --rh-shadow-md: 0 12px 32px rgba(6, 59, 31, 0.10);
+      --rh-radius-md: 14px;
+      --rh-radius-lg: 20px;
+
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: var(--rh-text-main);
+      line-height: 1.65;
+      background-color: var(--rh-white);
+      overflow-x: hidden;
+    }
+
+    #rh-about-wrapper *,
+    #rh-about-wrapper *::before,
+    #rh-about-wrapper *::after {
+      box-sizing: border-box;
+    }
+
+    #rh-about-wrapper a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .rh-container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .rh-section {
+      padding: 64px 0;
+    }
+
+    .rh-section-mint {
+      background-color: var(--rh-mint-bg);
+    }
+
+    .rh-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background-color: var(--rh-mint-soft);
+      color: var(--rh-green-dark);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .rh-section-header {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 42px;
+    }
+
+    .rh-section-header h2 {
+      font-size: clamp(26px, 3.2vw, 34px);
+      font-weight: 800;
+      color: var(--rh-green-dark);
+      margin: 0 0 12px;
+      line-height: 1.25;
+    }
+
+    .rh-section-header p {
+      font-size: 16px;
+      color: var(--rh-text-muted);
+      margin: 0;
+    }
+
+    .rh-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 10px;
+      font-size: 14.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.22s ease;
+      border: 2px solid transparent;
+    }
+
+    .rh-btn-primary {
+      background: linear-gradient(135deg, var(--rh-green-primary) 0%, var(--rh-green-bright) 100%);
+      color: var(--rh-white) !important;
+      box-shadow: 0 6px 18px rgba(21, 153, 34, 0.24);
+    }
+
+    .rh-btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(21, 153, 34, 0.32);
+    }
+
+    .rh-btn-outline {
+      background-color: var(--rh-white);
+      color: var(--rh-green-dark) !important;
+      border-color: var(--rh-green-primary);
+    }
+
+    .rh-btn-outline:hover {
+      background-color: var(--rh-mint-soft);
+      transform: translateY(-2px);
+    }
+
+    /* Hero */
+    .rh-about-hero {
+      padding: 64px 0 56px;
+      background: radial-gradient(circle at top right, #e6f6ec 0%, #ffffff 60%);
+      text-align: center;
+    }
+
+    .rh-about-hero h1 {
+      font-size: clamp(30px, 3.8vw, 42px);
+      font-weight: 800;
+      color: var(--rh-green-dark);
+      margin: 0 0 16px;
+      line-height: 1.2;
+    }
+
+    .rh-about-hero p {
+      font-size: 16.5px;
+      color: var(--rh-text-muted);
+      max-width: 740px;
+      margin: 0 auto;
+    }
+
+    /* Grids & Cards */
+    .rh-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .rh-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .rh-grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .rh-card {
+      background: var(--rh-white);
+      border: 1px solid var(--rh-border);
+      border-radius: var(--rh-radius-md);
+      padding: 28px;
+      box-shadow: var(--rh-shadow-sm);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .rh-card h3 {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--rh-green-dark);
+      margin: 0 0 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .rh-card p {
+      font-size: 15px;
+      color: var(--rh-text-muted);
+      margin: 0;
+    }
+
+    .rh-card ul {
+      margin: 10px 0 0;
+      padding-left: 18px;
+      font-size: 14.5px;
+      color: var(--rh-text-main);
+    }
+
+    .rh-card li {
+      margin-bottom: 8px;
+    }
+
+    .rh-inline-icon {
+      width: 22px;
+      height: 22px;
+      color: var(--rh-green-primary);
+      flex-shrink: 0;
+    }
+
+    /* Photo Placeholder (for real team & location photos) */
+    .rh-photo-slot {
+      border: 2px dashed var(--rh-green-primary);
+      background: var(--rh-mint-bg);
+      border-radius: var(--rh-radius-lg);
+      padding: 36px 24px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 280px;
+      color: var(--rh-green-dark);
+    }
+
+    .rh-photo-slot strong {
+      font-size: 15.5px;
+      margin: 12px 0 6px;
+      display: block;
+    }
+
+    .rh-photo-slot span {
+      font-size: 13.5px;
+      color: var(--rh-text-muted);
+      max-width: 340px;
+    }
+
+    /* Brand / Partner Pill */
+    .rh-brand-box {
+      background: var(--rh-white);
+      border: 1px solid var(--rh-border);
+      border-radius: var(--rh-radius-md);
+      padding: 22px 18px;
+      text-align: center;
+      box-shadow: var(--rh-shadow-sm);
+      font-weight: 700;
+      color: var(--rh-green-dark);
+      font-size: 15px;
+    }
+
+    .rh-brand-box span {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--rh-text-muted);
+      margin-top: 4px;
+    }
+
+    /* Legalitas Banner */
+    .rh-legal-banner {
+      background: linear-gradient(135deg, var(--rh-green-dark) 0%, var(--rh-teal-accent) 100%);
+      color: var(--rh-white);
+      border-radius: var(--rh-radius-lg);
+      padding: 36px;
+      box-shadow: var(--rh-shadow-md);
+    }
+
+    .rh-legal-banner h2 {
+      color: var(--rh-white);
+      margin: 0 0 10px;
+      font-size: clamp(22px, 2.8vw, 30px);
+    }
+
+    .rh-legal-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 24px;
+    }
+
+    .rh-legal-item {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 12px;
+      padding: 18px;
+    }
+
+    .rh-legal-item strong {
+      display: block;
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+
+    .rh-legal-item span {
+      font-size: 13.5px;
+      opacity: 0.9;
+    }
+
+    /* Floating WhatsApp */
+    .rh-wa-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 9999;
+      background-color: #25d366;
+      color: #ffffff !important;
+      padding: 13px 20px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.38);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .rh-wa-float:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px rgba(37, 211, 102, 0.48);
+    }
+
+    @media (max-width: 992px) {
+      .rh-grid-2,
+      .rh-grid-3,
+      .rh-legal-grid {
+        grid-template-columns: 1fr;
+      }
+      .rh-grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .rh-section {
+        padding: 48px 0;
+      }
+      .rh-grid-4 {
+        grid-template-columns: 1fr;
+      }
+      .rh-legal-banner {
+        padding: 26px 20px;
+      }
+      .rh-wa-float span.rh-wa-text {
+        display: none;
+      }
+      .rh-wa-float {
+        padding: 14px;
+      }
+    }
+  </style>
+
+  <!-- HERO -->
+  <section class="rh-about-hero">
+    <div class="rh-container">
+      <div class="rh-badge">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+        Tentang RE Hearing Solutions
+      </div>
+      <h1>Hadir sebagai Hearing Care Partner yang Dapat Anda Percaya</h1>
+      <p>
+        Kami percaya bahwa kesehatan pendengaran adalah kunci kualitas hidup, kehangatan keluarga, dan kemandirian. RE Hearing Solutions dibangun untuk mendampingi setiap pelanggan dengan kejujuran, edukasi yang jelas, dan layanan purna jual yang bertanggung jawab.
+      </p>
+    </div>
+  </section>
+
+  <!-- SEJARAH & MENGAPA HADIR -->
+  <section class="rh-section rh-section-mint">
+    <div class="rh-container">
+      <div class="rh-grid-2">
+        <div class="rh-card">
+          <h3>
+            <svg class="rh-inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Sejarah RE Hearing Solutions
+          </h3>
+          <p>
+            RE Hearing Solutions berawal dari kepedulian terhadap banyaknya keluarga yang kesulitan menemukan informasi alat bantu dengar yang jujur, mudah dipahami, dan tidak memaksa. Sejak awal berdiri, kami berkomitmen menghadirkan layanan yang menggabungkan teknologi pendengaran modern dengan pendampingan personal yang ramah.
+          </p>
+        </div>
+
+        <div class="rh-card">
+          <h3>
+            <svg class="rh-inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            Mengapa Perusahaan Ini Hadir
+          </h3>
+          <p>
+            Banyak orang menunda pemeriksaan pendengaran karena takut salah pilih produk, khawatir harga tidak transparan, atau bingung mencari perawatan setelah membeli. Kami hadir untuk menjawab kekhawatiran tersebut&mdash;menjadi mitra yang mendengarkan terlebih dahulu sebelum merekomendasikan solusi.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISI, MISI & KOMITMEN -->
+  <section class="rh-section">
+    <div class="rh-container">
+      <div class="rh-section-header">
+        <div class="rh-badge">Arah &amp; Nilai Kami</div>
+        <h2>Visi, Misi, dan Komitmen Terhadap Pelanggan</h2>
+        <p>Prinsip yang menjadi dasar setiap interaksi dan pelayanan kami.</p>
+      </div>
+
+      <div class="rh-grid-3">
+        <div class="rh-card">
+          <h3>
+            <svg class="rh-inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg>
+            Visi Kami
+          </h3>
+          <p>Menjadi mitra perawatan pendengaran terpercaya di Indonesia yang membantu setiap individu kembali terhubung dengan suara dan momen berharga dalam hidupnya.</p>
+        </div>
+
+        <div class="rh-card">
+          <h3>
+            <svg class="rh-inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4"/><path d="m16.2 7.8 2.9-2.9"/><path d="M18 12h4"/><path d="m16.2 16.2 2.9 2.9"/><path d="M12 18v4"/><path d="m4.9 19.1 2.9-2.9"/><path d="M2 12h4"/><path d="m4.9 4.9 2.9 2.9"/></svg>
+            Misi Kami
+          </h3>
+          <ul>
+            <li>Memberikan edukasi pendengaran yang akurat dan bebas stigma.</li>
+            <li>Menyediakan pilihan alat bantu dengar resmi dengan harga transparan.</li>
+            <li>Menghadirkan layanan fitting dan purna jual yang berkelanjutan.</li>
+          </ul>
+        </div>
+
+        <div class="rh-card">
+          <h3>
+            <svg class="rh-inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            Komitmen Pelanggan
+          </h3>
+          <ul>
+            <li>Tidak memaksakan pembelian produk yang tidak sesuai kebutuhan.</li>
+            <li>Menjelaskan spesifikasi, kelebihan, dan keterbatasan secara jujur.</li>
+            <li>Mendampingi masa adaptasi hingga pengguna merasa nyaman.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PENGALAMAN & KEAHLIAN TIM (FOTO ASLI) -->
+  <section class="rh-section rh-section-mint">
+    <div class="rh-container">
+      <div class="rh-grid-2" style="align-items:center;">
+        <div>
+          <div class="rh-badge">Tim &amp; Keahlian</div>
+          <h2 style="font-size:clamp(26px, 3vw, 34px); font-weight:800; color:var(--rh-green-dark); margin:0 0 14px;">Pengalaman dan Keahlian Tim</h2>
+          <p style="color:var(--rh-text-muted); margin:0 0 16px;">
+            Tim kami terdiri dari konsultan pendengaran dan teknisi perangkat yang berpengalaman menangani berbagai kebutuhan&mdash;mulai dari lansia, dewasa aktif, hingga pendampingan anak bersama mitra profesional.
+          </p>
+          <p style="color:var(--rh-text-muted); margin:0 0 22px;">
+            Untuk pemeriksaan audiometri klinis dan evaluasi medis, kami juga bekerja sama secara resmi dengan tenaga audiolog serta klinik THT rekanan.
+          </p>
+          <a href="https://wa.me/6285151993382?text=Halo%20RE%20Hearing%20Solutions,%20saya%20ingin%20berkonsultasi%20dengan%20tim%20Anda." target="_blank" rel="noopener" class="rh-btn rh-btn-primary">Konsultasi dengan Tim Kami</a>
+        </div>
+
+        <!-- Ganti kotak ini dengan tag <img> foto tim asli Anda dari Media Library WordPress -->
+        <div class="rh-photo-slot">
+          <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+          <strong>Area Foto Tim Asli RE Hearing Solutions</strong>
+          <span>Silakan ganti bagian ini dengan foto tim asli Anda dari Media Library WordPress (hindari foto stok agar kepercayaan pelanggan tetap terjaga).</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MITRA / MEREK YANG DIDISTRIBUSIKAN -->
+  <section class="rh-section">
+    <div class="rh-container">
+      <div class="rh-section-header">
+        <div class="rh-badge">Produk Resmi</div>
+        <h2>Mitra &amp; Merek yang Kami Distribusikan</h2>
+        <p>Kami hanya menyediakan perangkat resmi dengan dukungan suku cadang dan garansi yang jelas.</p>
+      </div>
+
+      <div class="rh-grid-4">
+        <div class="rh-brand-box">
+          RE-Clear Series
+          <span>Teknologi RIC &amp; Peredam Bising</span>
+        </div>
+        <div class="rh-brand-box">
+          RE-Comfort Series
+          <span>Model BTE Tangguh &amp; Ramah Lansia</span>
+        </div>
+        <div class="rh-brand-box">
+          RE-Invisible Series
+          <span>Custom ITE / CIC Diskret</span>
+        </div>
+        <div class="rh-brand-box">
+          Mitra Klinik &amp; Audiolog
+          <span>Jaringan Pemeriksaan Profesional</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOKASI OPERASIONAL & JADWAL KSO -->
+  <section class="rh-section rh-section-mint">
+    <div class="rh-container">
+      <div class="rh-grid-2" style="align-items:start;">
+        <!-- Ganti kotak ini dengan tag <img> foto tim/kegiatan di RS mitra Anda -->
+        <div class="rh-photo-slot" style="min-height:360px;">
+          <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          <strong>Area Foto Layanan di RS Mitra / Home Service</strong>
+          <span>Tampilkan foto asli kegiatan konsultasi di rumah sakit mitra atau layanan home service Anda dari Media Library WordPress.</span>
+        </div>
+
+        <div class="rh-card">
+          <h3>
+            <svg class="rh-inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
+            Jadwal Layanan &amp; Lokasi RS KSO
+          </h3>
+          <p style="margin-bottom:14px;">Layanan konsultasi dan pemeriksaan kami tersedia melalui janji temu di Rumah Sakit mitra (KSO) sesuai jadwal berikut:</p>
+          <ul style="margin-bottom:16px;">
+            <li><strong>Senin:</strong> RS Reksa Waluya Mojokerto</li>
+            <li><strong>Selasa:</strong> RSUD Jombang</li>
+            <li><strong>Rabu:</strong> RS Wonolangan Probolinggo</li>
+            <li><strong>Kamis:</strong> RS Aisyiyah Bojonegoro</li>
+            <li><strong>Jumat:</strong> RS Al Irsyad Surabaya</li>
+            <li><strong>Sabtu:</strong> RSUD Padangan Bojonegoro</li>
+          </ul>
+          <p style="font-size:14px; color:var(--rh-green-dark); background:var(--rh-mint-bg); padding:12px 14px; border-radius:10px; border:1px solid var(--rh-border); margin-bottom:16px;">
+            <strong>Surabaya Home Service:</strong> Gratis ongkos kirim (Free Ongkir).<br/>
+            <strong>Mitra RS &amp; Apotik Lainnya (By Appointment):</strong> RSUD Soegiri Lamongan, RSUD Zyn Sampang, RSUD Smart Pamekasan, Apotik Nusa Bojonegoro, Apotik Tunjung Wilis Nganjuk, RS Bhayangkara Porong Sidoarjo, dan RS Mitra Sehat Situbondo.
+          </p>
+          <a href="https://wa.me/6285151993382?text=Halo%20RE%20Hearing%20Solutions,%20saya%20ingin%20membuat%20janji%20temu%20di%20RS%20KSO%20atau%20Home%20Service%20Surabaya." target="_blank" rel="noopener" class="rh-btn rh-btn-primary">Buat Janji Temu via WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOMBOL WHATSAPP MENGAMBANG -->
+  <a href="https://wa.me/6285151993382?text=Halo%20RE%20Hearing%20Solutions,%20saya%20ingin%20bertanya%20tentang%20layanan%20Anda." target="_blank" rel="noopener" class="rh-wa-float" aria-label="Konsultasi via WhatsApp">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.531.078-1.203.109-1.938-.125-.453-.141-1.031-.328-1.766-.641-3.094-1.328-5.109-4.453-5.266-4.656-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .406.016.594.016.188 0 .438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.422-.469.563-.156.156-.328.328-.141.656.188.328.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.625 1.609.328.156.516.125.703-.094.188-.219.813-.953 1.031-1.281.219-.328.438-.266.734-.156.297.109 1.891.891 2.219 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z"/>
+    </svg>
+    <span class="rh-wa-text">Konsultasi WhatsApp</span>
+  </a>
+</div>

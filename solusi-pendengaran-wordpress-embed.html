@@ -1,0 +1,780 @@
+<!-- ==========================================================================
+  RE HEARING SOLUTIONS — HALAMAN SOLUSI PENDENGARAN (WORDPRESS EMBED READY)
+  Tanpa <header> & <footer>. Siap ditempel ke Custom HTML / Elementor HTML.
+========================================================================== -->
+
+<div id="rh-solusi-wrapper">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+    #rh-solusi-wrapper {
+      --rh-green-dark: #063b1f;
+      --rh-green-primary: #0d6e3a;
+      --rh-green-bright: #159922;
+      --rh-teal-accent: #0d6e52;
+      --rh-mint-bg: #f3faf5;
+      --rh-mint-soft: #e6f5eb;
+      --rh-white: #ffffff;
+      --rh-text-main: #1a2920;
+      --rh-text-muted: #4b5e53;
+      --rh-border: #d7e8dc;
+      --rh-shadow-sm: 0 4px 16px rgba(6, 59, 31, 0.06);
+      --rh-shadow-md: 0 12px 32px rgba(6, 59, 31, 0.10);
+      --rh-radius-md: 14px;
+      --rh-radius-lg: 20px;
+
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: var(--rh-text-main);
+      line-height: 1.65;
+      background-color: var(--rh-white);
+      overflow-x: hidden;
+    }
+
+    #rh-solusi-wrapper *,
+    #rh-solusi-wrapper *::before,
+    #rh-solusi-wrapper *::after {
+      box-sizing: border-box;
+    }
+
+    #rh-solusi-wrapper a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .rh-container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .rh-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background-color: var(--rh-mint-soft);
+      color: var(--rh-green-dark);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .rh-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 10px;
+      font-size: 14.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.22s ease;
+      border: 2px solid transparent;
+    }
+
+    .rh-btn-primary {
+      background: linear-gradient(135deg, var(--rh-green-primary) 0%, var(--rh-green-bright) 100%);
+      color: var(--rh-white) !important;
+      box-shadow: 0 6px 18px rgba(21, 153, 34, 0.24);
+    }
+
+    .rh-btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(21, 153, 34, 0.32);
+    }
+
+    .rh-btn-outline {
+      background-color: var(--rh-white);
+      color: var(--rh-green-dark) !important;
+      border-color: var(--rh-green-primary);
+    }
+
+    .rh-btn-outline:hover {
+      background-color: var(--rh-mint-soft);
+      transform: translateY(-2px);
+    }
+
+    /* Hero */
+    .rh-solusi-hero {
+      padding: 64px 0 48px;
+      background: radial-gradient(circle at top right, #e6f6ec 0%, #ffffff 60%);
+      text-align: center;
+    }
+
+    .rh-solusi-hero h1 {
+      font-size: clamp(30px, 3.8vw, 42px);
+      font-weight: 800;
+      color: var(--rh-green-dark);
+      margin: 0 0 16px;
+      line-height: 1.2;
+    }
+
+    .rh-solusi-hero p {
+      font-size: 16.5px;
+      color: var(--rh-text-muted);
+      max-width: 720px;
+      margin: 0 auto 28px;
+    }
+
+    /* Quick Jump Pills */
+    .rh-jump-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .rh-jump-pill {
+      padding: 9px 16px;
+      border-radius: 999px;
+      background: var(--rh-white);
+      border: 1px solid var(--rh-border);
+      color: var(--rh-green-dark);
+      font-size: 13.5px;
+      font-weight: 600;
+      box-shadow: var(--rh-shadow-sm);
+      transition: all 0.2s ease;
+    }
+
+    .rh-jump-pill:hover {
+      background: var(--rh-green-primary);
+      color: var(--rh-white);
+      border-color: var(--rh-green-primary);
+    }
+
+    .rh-disclaimer-note {
+      font-size: 13px;
+      color: var(--rh-text-muted);
+      background: var(--rh-mint-bg);
+      border: 1px solid var(--rh-border);
+      border-radius: 10px;
+      padding: 10px 16px;
+      display: inline-block;
+      margin-top: 10px;
+    }
+
+    /* Solution Sections */
+    .rh-solusi-section {
+      padding: 56px 0;
+    }
+
+    .rh-solusi-section:nth-of-type(even) {
+      background-color: var(--rh-mint-bg);
+    }
+
+    .rh-solusi-card {
+      background: var(--rh-white);
+      border: 1px solid var(--rh-border);
+      border-radius: var(--rh-radius-lg);
+      padding: 36px;
+      box-shadow: var(--rh-shadow-sm);
+    }
+
+    .rh-solusi-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 24px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--rh-border);
+    }
+
+    .rh-solusi-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: var(--rh-mint-soft);
+      color: var(--rh-green-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .rh-solusi-head h2 {
+      font-size: clamp(22px, 2.6vw, 28px);
+      font-weight: 800;
+      color: var(--rh-green-dark);
+      margin: 0 0 6px;
+      line-height: 1.25;
+    }
+
+    .rh-solusi-head p {
+      margin: 0;
+      color: var(--rh-text-muted);
+      font-size: 15.5px;
+    }
+
+    .rh-solusi-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+      margin-bottom: 26px;
+    }
+
+    .rh-info-box {
+      background: var(--rh-mint-bg);
+      border: 1px solid var(--rh-border);
+      border-radius: var(--rh-radius-md);
+      padding: 20px;
+    }
+
+    .rh-info-box h3 {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--rh-green-dark);
+      margin: 0 0 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .rh-info-box p {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--rh-text-main);
+    }
+
+    .rh-info-box ul {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 14.5px;
+      color: var(--rh-text-main);
+    }
+
+    .rh-info-box li {
+      margin-bottom: 6px;
+    }
+
+    .rh-solusi-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 20px 24px;
+      border-radius: var(--rh-radius-md);
+      background: linear-gradient(135deg, var(--rh-green-dark) 0%, var(--rh-teal-accent) 100%);
+      color: var(--rh-white);
+    }
+
+    .rh-solusi-footer-info strong {
+      display: block;
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+
+    .rh-solusi-footer-info span {
+      font-size: 14px;
+      opacity: 0.92;
+    }
+
+    .rh-btn-white {
+      background-color: var(--rh-white);
+      color: var(--rh-green-dark) !important;
+      white-space: nowrap;
+    }
+
+    .rh-btn-white:hover {
+      background-color: var(--rh-mint-soft);
+      transform: translateY(-2px);
+    }
+
+    /* Floating WhatsApp */
+    .rh-wa-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 9999;
+      background-color: #25d366;
+      color: #ffffff !important;
+      padding: 13px 20px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.38);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .rh-wa-float:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px rgba(37, 211, 102, 0.48);
+    }
+
+    @media (max-width: 768px) {
+      .rh-solusi-card {
+        padding: 22px;
+      }
+      .rh-solusi-grid {
+        grid-template-columns: 1fr;
+      }
+      .rh-solusi-head {
+        flex-direction: column;
+      }
+      .rh-wa-float span.rh-wa-text {
+        display: none;
+      }
+      .rh-wa-float {
+        padding: 14px;
+      }
+    }
+
+    /* Hearing Needs Assessment Form */
+    .rh-assessment-section {
+      padding: 40px 0;
+      background-color: var(--rh-mint-bg);
+    }
+
+    .rh-assessment-box {
+      background: var(--rh-white);
+      border: 1px solid var(--rh-border);
+      border-radius: var(--rh-radius-lg);
+      padding: 36px;
+      box-shadow: var(--rh-shadow-md);
+    }
+
+    .rh-assessment-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin: 20px 0;
+    }
+
+    .rh-assess-label {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--rh-green-dark);
+      margin-bottom: 6px;
+    }
+
+    .rh-assess-select {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1px solid var(--rh-border);
+      border-radius: 10px;
+      font-size: 14px;
+      font-family: inherit;
+      color: var(--rh-text-main);
+      background: var(--rh-mint-bg);
+    }
+
+    .rh-assess-result {
+      display: none;
+      margin-top: 20px;
+      padding: 20px;
+      border-radius: var(--rh-radius-md);
+      background: var(--rh-mint-soft);
+      border: 1px solid var(--rh-green-primary);
+    }
+
+    @media (max-width: 768px) {
+      .rh-assessment-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+
+  <!-- HERO -->
+  <section class="rh-solusi-hero">
+    <div class="rh-container">
+      <div class="rh-badge">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+        Solusi Pendengaran Berbasis Kebutuhan
+      </div>
+      <h1>Setiap Pendengaran Unik. Kami Memahami Tantangan Anda.</h1>
+      <p>
+        Perubahan kemampuan mendengar bukanlah hal yang perlu disembunyikan atau dihadapi sendirian. Pilih situasi yang paling menggambarkan kondisi Anda atau orang tercinta untuk melihat langkah pendampingan yang tepat.
+      </p>
+
+      <nav class="rh-jump-nav" aria-label="Navigasi Solusi Pendengaran">
+        <a href="#solusi-lansia" class="rh-jump-pill">Untuk Lansia</a>
+        <a href="#solusi-dewasa" class="rh-jump-pill">Untuk Dewasa</a>
+        <a href="#solusi-anak" class="rh-jump-pill">Untuk Anak</a>
+        <a href="#solusi-percakapan" class="rh-jump-pill">Sulit Saat Percakapan</a>
+        <a href="#solusi-ramai" class="rh-jump-pill">Sulit di Tempat Ramai</a>
+        <a href="#solusi-satu-dua" class="rh-jump-pill">Satu atau Kedua Telinga</a>
+      </nav>
+
+      <div class="rh-disclaimer-note">
+        <strong>Catatan Penting:</strong> Informasi di bawah ini bersifat edukatif untuk membantu Anda mengenali kebutuhan awal, bukan sebagai diagnosis medis. Pemeriksaan langsung oleh tenaga profesional tetap diperlukan.
+      </div>
+    </div>
+  </section>
+
+  <!-- HEARING NEEDS ASSESSMENT -->
+  <section class="rh-assessment-section">
+    <div class="rh-container">
+      <div class="rh-assessment-box">
+        <div class="rh-badge" style="margin-bottom:10px;">Evaluasi Kebutuhan Awal</div>
+        <h2 style="font-size:clamp(22px, 2.8vw, 28px); font-weight:800; color:var(--rh-green-dark); margin:0 0 8px;">Hearing Needs Assessment</h2>
+        <p style="margin:0; font-size:15px; color:var(--rh-text-muted);">
+          Jawab 3 pertanyaan singkat berikut untuk mendapatkan arahan konsultasi yang paling sesuai. Hasil ini bukan diagnosis medis maupun penentuan alat secara otomatis.
+        </p>
+
+        <form id="rh-assess-form">
+          <div class="rh-assessment-grid">
+            <div>
+              <label class="rh-assess-label" for="rh-q-user">Siapa yang membutuhkan?</label>
+              <select id="rh-q-user" class="rh-assess-select">
+                <option value="Lansia (Orang Tua)">Lansia (Orang Tua)</option>
+                <option value="Dewasa Aktif">Dewasa Aktif</option>
+                <option value="Anak-anak">Anak-anak</option>
+              </select>
+            </div>
+            <div>
+              <label class="rh-assess-label" for="rh-q-issue">Kesulitan yang paling terasa?</label>
+              <select id="rh-q-issue" class="rh-assess-select">
+                <option value="Sulit menangkap percakapan">Sulit menangkap percakapan</option>
+                <option value="Sulit mendengar di tempat ramai">Sulit mendengar di tempat ramai</option>
+                <option value="Volume TV / telepon terasa kurang jelas">Volume TV / telepon kurang jelas</option>
+                <option value="Salah satu atau kedua telinga kurang responsif">Satu / kedua telinga kurang responsif</option>
+              </select>
+            </div>
+            <div>
+              <label class="rh-assess-label" for="rh-q-activity">Aktivitas harian utama?</label>
+              <select id="rh-q-activity" class="rh-assess-select">
+                <option value="Di rumah bersama keluarga">Di rumah bersama keluarga</option>
+                <option value="Bekerja / rapat / profesional">Bekerja / rapat / profesional</option>
+                <option value="Aktivitas sosial / luar ruangan">Aktivitas sosial / luar ruangan</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" class="rh-btn rh-btn-primary">Lihat Rekomendasi Konsultasi</button>
+        </form>
+
+        <div id="rh-assess-result" class="rh-assess-result">
+          <strong style="display:block; font-size:16px; color:var(--rh-green-dark); margin-bottom:6px;">Rekomendasi Langkah Selanjutnya:</strong>
+          <p id="rh-assess-text" style="margin:0 0 14px; font-size:14.5px; color:var(--rh-text-main);"></p>
+          <a id="rh-assess-wa" href="#" target="_blank" rel="noopener" class="rh-btn rh-btn-primary">Lanjutkan Konsultasi via WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1. LANSIA -->
+  <section id="solusi-lansia" class="rh-solusi-section">
+    <div class="rh-container">
+      <div class="rh-solusi-card">
+        <div class="rh-solusi-head">
+          <div class="rh-solusi-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <div>
+            <h2>1. Alat Bantu Dengar untuk Lansia</h2>
+            <p>Seiring bertambahnya usia, kepekaan sel rambut halus di telinga bagian dalam dapat menurun secara alami. Hal ini sering membuat orang tua merasa suara terdengar kurang jelas atau seperti bergumam.</p>
+          </div>
+        </div>
+
+        <div class="rh-solusi-grid">
+          <div class="rh-info-box">
+            <h3>Gejala yang Umum Dialami</h3>
+            <ul>
+              <li>Sering meminta anggota keluarga mengulang ucapan.</li>
+              <li>Volume televisi atau radio disetel lebih keras dari biasanya.</li>
+              <li>Sulit mendengar suara bernada tinggi (seperti suara cucu atau bel rumah).</li>
+            </ul>
+          </div>
+          <div class="rh-info-box">
+            <h3>Dampak Terhadap Aktivitas Sehari-hari</h3>
+            <p>Lansia sering kali menjadi lebih pendiam saat berkumpul bersama keluarga karena lelah berusaha menebak percakapan, yang lama-kelamaan dapat memicu rasa terisolasi.</p>
+          </div>
+          <div class="rh-info-box">
+            <h3>Pilihan Solusi</h3>
+            <p>Alat bantu dengar dengan tombol kontrol yang mudah diraba, suara yang lembut namun jernih, serta fitur pengurang siulan (feedback) agar nyaman dipakai seharian.</p>
+          </div>
+          <div class="rh-info-box">
+            <h3>Kapan Perlu Pemeriksaan Pendengaran?</h3>
+            <p>Segera jadwalkan pemeriksaan bila keluhan sudah berlangsung lebih dari beberapa minggu atau mulai memengaruhi kehangatan komunikasi di rumah.</p>
+          </div>
+        </div>
+
+        <div class="rh-solusi-footer">
+          <div class="rh-solusi-footer-info">
+            <strong>Produk Relevan: RE-Comfort BTE Plus</strong>
+            <span>Model Behind-The-Ear yang kokoh, mudah dioperasikan, dan nyaman untuk penggunaan harian lansia.</span>
+          </div>
+          <a href="https://wa.me/6285151993382?text=Halo%20RE%20Hearing%20Solutions,%20saya%20ingin%20konsultasi%20alat%20bantu%20dengar%20untuk%20lansia." target="_blank" rel="noopener" class="rh-btn rh-btn-white">Konsultasi untuk Lansia</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. DEWASA -->
+  <section id="solusi-dewasa" class="rh-solusi-section">
+    <div class="rh-container">
+      <div class="rh-solusi-card">
+        <div class="rh-solusi-head">
+          <div class="rh-solusi-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+          </div>
+          <div>
+            <h2>2. Alat Bantu Dengar untuk Dewasa</h2>
+            <p>Pada usia produktif, gangguan pendengaran dapat terjadi akibat paparan kebisingan kerja, faktor genetik, atau riwayat infeksi telinga, yang sering kali disadari terlambat.</p>
+          </div>
+        </div>
+
+        <div class="rh-solusi-grid">
+          <div class="rh-info-box">
+            <h3>Gejala yang Umum Dialami</h3>
+            <ul>
+              <li>Kesulitan menangkap detail saat rapat kerja atau panggilan telepon.</li>
+              <li>Merasa cepat lelah setelah berinteraksi sosial seharian.</li>
+              <li>Kadang disertai suara berdenging (tinnitus) di telinga.</li>
+            </ul>
+          </div>
+          <div class="rh-info-box">
+            <h3>Dampak Terhadap Aktivitas Sehari-hari</h3>
+            <p>Dapat menurunkan rasa percaya diri di lingkungan profesional, memicu salah paham saat bekerja, dan mengurangi kenyamanan saat bersosialisasi.</p>
+          </div>
+          <div class="rh-info-box">
+            <h3>Pilihan Solusi</h3>
+            <p>Perangkat berdesain ramping atau tersembunyi dengan konektivitas Bluetooth untuk langsung terhubung ke ponsel dan laptop saat rapat.</p>
+          </div>
+          <div class="rh-info-box">
+            <h3>Kapan Perlu Pemeriksaan Pendengaran?</h3>
+            <p>Ketika Anda mulai sering menebak kata-kata rekan kerja atau merasa salah satu telinga kurang responsif saat menerima telepon.</p>
+          </div>
+        </div>
+
+        <div class="rh-solusi-footer">
+          <div class="rh-solusi-footer-info">
+            <strong>Produk Relevan: RE-Clear RIC Pro / RE-Invisible CIC</strong>
+            <span>Ringan, diskret, dan mendukung konektivitas modern untuk menunjang mobilitas kerja.</span>
+          </div>
+          <a href="https://wa.me/6285151993382?text=Halo%20RE%20Hearing%20Solutions,%20saya%20ingin%20konsultasi%20alat%20bantu%20dengar%20untuk%20dewasa." target="_blank" rel="noopener" class="rh-btn rh-btn-white">Konsultasi untuk Dewasa</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. ANAK -->
+  <section id="solusi-anak" class="rh-solusi-section">
+    <div class="rh-container">
+      <div class="rh-solusi-card">
+        <div class="rh-solusi-head">
+          <div class="rh-solusi-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" x2="9.01" y1="9" y2="9"/><line x1="15" x2="15.01" y1="9" y2="9"/></svg>
+          </div>
+          <div>
+            <h2>3. Alat Bantu Dengar untuk Anak</h2>
+            <p>Pendengaran adalah fondasi utama perkembangan bicara, bahasa, dan belajar anak. Penanganan yang tepat sejak dini membantu anak tumbuh optimal dan percaya diri.</p>
+          </div>
+        </div>
+
+        <div class="rh-solusi-grid">
+          <div class="rh-info-box">
+            <h3>Gejala yang Umum Dialami</h3>
+            <ul>
+              <li>Anak kurang merespons saat dipanggil dari belakang atau ruangan lain.</li>
+              <li>Perkembangan kosakata atau kejelasan bicara tampak lebih lambat.</li>
+              <li>Sering mendekatkan telinga ke sumber suara atau menonton dengan suara keras.</li>
+            </ul>
+          </div>
+          <div class="rh-info-box">
+            <h3>Dampak Terhadap Aktivitas Sehari-hari</h3>
+            <p>Anak dapat mengalami kesulitan mengikuti pelajaran di kelas, mudah frustrasi saat berkomunikasi, dan kurang aktif bermain dengan teman sebaya.</p>
+          </div>
+          <div class="rh-info-box">
+            <h3>Pilihan Solusi</h3>
+            <p>Alat bantu dengar khusus anak yang aman (dengan pengunci baterai), tahan keringat/air, dan dapat disesuaikan seiring pertumbuhan telinga anak.</p>
+          </div>
+          <div class="rh-info-box">
+            <h3>Kapan Perlu Pemeriksaan Pendengaran?</h3>
+            <p>Segera konsultasikan ke dokter THT atau audiolog anak jika orang tua melihat tanda keterlambatan respons suara atau bicara.</p>
+          </div>
+        </div>
+
+        <div class="rh-solusi-footer">
+          <div class="rh-solusi-footer-info">
+            <strong>Produk Relevan: RE-Comfort BTE Pediatric</strong>
+            <span>Dirancang aman, tahan banting, dan nyaman untuk aktivitas belajar serta bermain anak.</span>
+          </div>
+          <a href="https://wa.me/6285151993382?text=Halo%20RE%20Hearing%20Solutions,%20saya%20ingin%20konsultasi%20alat%20bantu%20dengar%20untuk%20anak." target="_blank" rel="noopener" class="rh-btn rh-btn-white">Konsultasi untuk Anak</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. KESULITAN SAAT PERCAKAPAN -->
+  <section id="solusi-percakapan" class="rh-solusi-section">
+    <div class="rh-container">
+      <div class="rh-solusi-card">
+        <div class="rh-solusi-head">
+          <div class="rh-solusi-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <div>
+            <h2>4. Kesulitan Mendengar Saat Percakapan</h2>
+            <p>Banyak orang masih bisa mendengar adanya suara, tetapi kesulitan membedakan huruf konsonan sehingga kalimat terdengar kabur atau tidak utuh.</p>
+          </div>
+        </div>
+
+        <div class="rh-solusi-grid">
+          <div class="rh-info-box">
+            <h3>Gejala yang Umum Dialami</h3>
+            <ul>
+              <li>Merasa lawan bicara berbicara terlalu cepat atau kurang jelas.</li>
+              <li>Sering salah menangkap kata yang bunyinya mirip.</li>
+              <li>Harus melihat gerak bibir lawan bicara untuk memahami kalimat.</li>
+            </ul>
+          </div>
+          <div class="rh-info-box">
+            <h3>Dampak Terhadap Aktivitas Sehari-hari</h3>
+            <p>Percakapan santai bersama pasangan atau teman menjadi terasa melelahkan karena otak harus bekerja ekstra keras mengisi bagian kata yang hilang.</p>
+          </div>
+          <div class="rh-info-box">
+            <h3>Pilihan Solusi</h3>
+            <p>Alat bantu dengar dengan pemrosesan kejernihan vokal (speech enhancement) yang menonjolkan frekuensi suara manusia secara natural.</p>
+          </div>
+          <div class="rh-info-box">
+            <h3>Kapan Perlu Pemeriksaan Pendengaran?</h3>
+            <p>Bila Anda sering merasa "mendengar suaranya, tapi tidak menangkap maksudnya" dalam percakapan empat mata.</p>
+          </div>
+        </div>
+
+        <div class="rh-solusi-footer">
+          <div class="rh-solusi-footer-info">
+            <strong>Produk Relevan: RE-Clear RIC Pro</strong>
+            <span>Dilengkapi teknologi penjelas vokal agar setiap kata terdengar lebih utuh dan natural.</span>
+          </div>
+          <a href="https://wa.me/6285151993382?text=Halo%20RE%20Hearing%20Solutions,%20saya%20mengalami%20kesulitan%20mendengar%20saat%20percakapan." target="_blank" rel="noopener" class="rh-btn rh-btn-white">Konsultasi Masalah Percakapan</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. KESULITAN DI TEMPAT RAMAI -->
+  <section id="solusi-ramai" class="rh-solusi-section">
+    <div class="rh-container">
+      <div class="rh-solusi-card">
+        <div class="rh-solusi-head">
+          <div class="rh-solusi-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+          </div>
+          <div>
+            <h2>5. Kesulitan Mendengar di Tempat Ramai</h2>
+            <p>Di restoran, acara keluarga, atau tempat ibadah, suara latar sering kali bercampur dan menutupi suara orang yang sedang berbicara di depan Anda.</p>
+          </div>
+        </div>
+
+        <div class="rh-solusi-grid">
+          <div class="rh-info-box">
+            <h3>Gejala yang Umum Dialami</h3>
+            <ul>
+              <li>Suara piring, musik, atau keramaian terasa lebih dominan daripada suara teman bicara.</li>
+              <li>Cenderung hanya mengangguk atau tersenyum saat berada di acara ramai.</li>
+              <li>Mulai menghindari makan di luar atau pertemuan besar.</li>
+            </ul>
+          </div>
+          <div class="rh-info-box">
+            <h3>Dampak Terhadap Aktivitas Sehari-hari</h3>
+            <p>Mengurangi kesenangan saat menghadiri momen sosial penting seperti pernikahan, arisan keluarga, atau makan malam bersama.</p>
+          </div>
+          <div class="rh-info-box">
+            <h3>Pilihan Solusi</h3>
+            <p>Alat bantu dengar dengan mikrofon direksional dan peredam bising adaptif yang fokus menangkap suara dari arah depan sambil meredam kebisingan sekitar.</p>
+          </div>
+          <div class="rh-info-box">
+            <h3>Kapan Perlu Pemeriksaan Pendengaran?</h3>
+            <p>Jika Anda merasa nyaman mengobrol di ruangan sunyi, namun langsung kewalahan begitu berada di ruangan yang ramai.</p>
+          </div>
+        </div>
+
+        <div class="rh-solusi-footer">
+          <div class="rh-solusi-footer-info">
+            <strong>Produk Relevan: RE-Clear RIC Pro (Noise Reduction)</strong>
+            <span>Memiliki fitur peredam bising otomatis untuk kenyamanan mendengar di lingkungan dinamis.</span>
+          </div>
+          <a href="https://wa.me/6285151993382?text=Halo%20RE%20Hearing%20Solutions,%20saya%20kesulitan%20mendengar%20di%20tempat%20ramai." target="_blank" rel="noopener" class="rh-btn rh-btn-white">Konsultasi Masalah Tempat Ramai</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. SATU ATAU KEDUA TELINGA -->
+  <section id="solusi-satu-dua" class="rh-solusi-section">
+    <div class="rh-container">
+      <div class="rh-solusi-card">
+        <div class="rh-solusi-head">
+          <div class="rh-solusi-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8.5a6.5 6.5 0 1 1 13 0c0 6-6 6-6 10a3.5 3.5 0 1 1-7 0"/><path d="M15 8.5a2.5 2.5 0 0 0-5 0v1a2 2 0 1 1 0 4"/></svg>
+          </div>
+          <div>
+            <h2>6. Gangguan Pendengaran pada Salah Satu atau Kedua Telinga</h2>
+            <p>Gangguan pendengaran bisa terjadi pada satu sisi saja (unilateral) atau kedua telinga sekaligus (bilateral) dengan tingkat yang mungkin berbeda antara kiri dan kanan.</p>
+          </div>
+        </div>
+
+        <div class="rh-solusi-grid">
+          <div class="rh-info-box">
+            <h3>Gejala yang Umum Dialami</h3>
+            <ul>
+              <li>Selalu memiringkan satu sisi kepala agar bisa mendengar lebih jelas.</li>
+              <li>Sulit menentukan dari arah mana suara datang (misalnya klakson atau panggilan).</li>
+              <li>Merasa suara terdengar tidak seimbang antara telinga kiri dan kanan.</li>
+            </ul>
+          </div>
+          <div class="rh-info-box">
+            <h3>Dampak Terhadap Aktivitas Sehari-hari</h3>
+            <p>Kesulitan menentukan arah suara dapat memengaruhi kewaspadaan saat berkendara atau menyeberang jalan, serta membuat orientasi ruang terasa kurang nyaman.</p>
+          </div>
+          <div class="rh-info-box">
+            <h3>Pilihan Solusi</h3>
+            <p>Penyetelan perangkat secara individual untuk masing-masing telinga (atau konfigurasi khusus satu sisi) agar keseimbangan suara dan persepsi arah kembali optimal.</p>
+          </div>
+          <div class="rh-info-box">
+            <h3>Kapan Perlu Pemeriksaan Pendengaran?</h3>
+            <p>Segera lakukan pemeriksaan audiometri untuk mengetahui profil masing-masing telinga—terutama bila penurunan terjadi tiba-tiba pada satu sisi.</p>
+          </div>
+        </div>
+
+        <div class="rh-solusi-footer">
+          <div class="rh-solusi-footer-info">
+            <strong>Produk Relevan: RE-Clear RIC Pro / RE-Comfort BTE Plus</strong>
+            <span>Dapat disesuaikan secara presisi untuk kebutuhan satu telinga maupun kedua telinga.</span>
+          </div>
+          <a href="https://wa.me/6285151993382?text=Halo%20RE%20Hearing%20Solutions,%20saya%20ingin%20konsultasi%20mengenai%20gangguan%20pada%20satu%20atau%20kedua%20telinga." target="_blank" rel="noopener" class="rh-btn rh-btn-white">Konsultasi Sekarang</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOMBOL WHATSAPP MENGAMBANG -->
+  <a href="https://wa.me/6285151993382?text=Halo%20RE%20Hearing%20Solutions,%20saya%20ingin%20konsultasi%20solusi%20pendengaran." target="_blank" rel="noopener" class="rh-wa-float" aria-label="Konsultasi via WhatsApp">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.531.078-1.203.109-1.938-.125-.453-.141-1.031-.328-1.766-.641-3.094-1.328-5.109-4.453-5.266-4.656-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .406.016.594.016.188 0 .438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.422-.469.563-.156.156-.328.328-.141.656.188.328.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.625 1.609.328.156.516.125.703-.094.188-.219.813-.953 1.031-1.281.219-.328.438-.266.734-.156.297.109 1.891.891 2.219 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z"/>
+    </svg>
+    <span class="rh-wa-text">Konsultasi WhatsApp</span>
+  </a>
+
+  <script>
+    (function () {
+      var form = document.getElementById('rh-assess-form');
+      if (!form) return;
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var user = document.getElementById('rh-q-user').value;
+        var issue = document.getElementById('rh-q-issue').value;
+        var activity = document.getElementById('rh-q-activity').value;
+
+        var recText = 'Untuk kebutuhan ' + user + ' dengan keluhan "' + issue + '" pada aktivitas "' + activity + '", kami menyarankan sesi konsultasi awal dan pemeriksaan pendengaran langsung agar tim kami dapat mengevaluasi kondisi telinga serta merekomendasikan pilihan yang paling nyaman.';
+        document.getElementById('rh-assess-text').textContent = recText;
+
+        var waMsg = 'Halo RE Hearing Solutions, saya sudah mengisi Hearing Needs Assessment:%0A- Pengguna: ' + encodeURIComponent(user) +
+                    '%0A- Keluhan: ' + encodeURIComponent(issue) +
+                    '%0A- Aktivitas: ' + encodeURIComponent(activity) +
+                    '%0AMohon arahan konsultasi lebih lanjut.';
+        document.getElementById('rh-assess-wa').href = 'https://wa.me/6285151993382?text=' + waMsg;
+        document.getElementById('rh-assess-result').style.display = 'block';
+      });
+    })();
+  </script>
+</div>
