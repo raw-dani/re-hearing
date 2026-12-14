@@ -155,7 +155,7 @@ class Rejaton_Catalog_Product_Fields {
 		$preview_html = Rejaton_Catalog_Template_Renderer::render( $post->ID, $chosen_template_id ? $chosen_template_id : $default_id, true );
 		?>
 		<div class="rj-template-selector-bar">
-			<?php $disable_template = Rejaton_Catalog_Product_Meta::get_meta( $post->ID, 'disable_template', '' ); ?>
+			<?php $disable_template = Rejaton_Catalog_Product_Meta::get_meta( $post->ID, 'disable_template', '1' ); ?>
 			<p style="margin:0 0 12px;">
 				<label for="rj_disable_template" style="display:inline-flex; align-items:center; gap:8px; font-weight:600; color:#063b1f;">
 					<input type="checkbox" name="rj_disable_template" id="rj_disable_template" value="1" <?php checked( $disable_template, '1' ); ?> />

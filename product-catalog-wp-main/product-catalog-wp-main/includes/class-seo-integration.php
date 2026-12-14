@@ -72,8 +72,8 @@ class Rejaton_Catalog_SEO_Integration {
 			}
 			echo "<!-- / Rejaton Product Catalog SEO -->\n\n";
 		} elseif ( is_post_type_archive( 'rejaton_product' ) ) {
-			$title     = __( 'Katalog Produk Pompa Air Tenaga Surya', 'rejaton-product-catalog' ) . ' | ' . get_bloginfo( 'name' );
-			$desc      = __( 'Katalog lengkap spesifikasi pompa air tenaga surya resmi, submersible, dan sistem solar pumping untuk pengadaan pertanian serta air bersih.', 'rejaton-product-catalog' );
+			$title     = __( 'Katalog Alat Bantu Dengar', 'rejaton-product-catalog' ) . ' | ' . get_bloginfo( 'name' );
+			$desc      = __( 'Katalog lengkap alat bantu dengar resmi dengan teknologi digital modern, nyaman dipakai harian, dan didampingi oleh Hearing Care Partner terpercaya.', 'rejaton-product-catalog' );
 			$permalink = get_post_type_archive_link( 'rejaton_product' );
 
 			echo "\n<!-- Rejaton Product Catalog Archive SEO -->\n";
@@ -120,6 +120,8 @@ class Rejaton_Catalog_SEO_Integration {
 		$cats = get_the_terms( $product_id, 'rejaton_product_cat' );
 		$cat_name = ( ! empty( $cats ) && ! is_wp_error( $cats ) ) ? $cats[0]->name : '';
 
+		$merek_produk = rejaton_get_field_value( $product_id, 'merek_produk', 'RE Hearing Solutions' );
+
 		// Product schema
 		$schema = array(
 			'@context'    => 'https://schema.org',
@@ -129,7 +131,7 @@ class Rejaton_Catalog_SEO_Integration {
 			'url'         => $permalink,
 			'brand'       => array(
 				'@type' => 'Brand',
-				'name'  => 'Rejaton',
+				'name'  => $merek_produk,
 			),
 			'offers'      => array(
 				'@type'         => 'Offer',

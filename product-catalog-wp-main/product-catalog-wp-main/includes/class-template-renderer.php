@@ -18,7 +18,7 @@ class Rejaton_Catalog_Template_Renderer {
 	 * @return string Rendered safe HTML
 	 */
 	public static function render( $product_id, $template_id = null, $is_preview = false ) {
-		$disable_template = Rejaton_Catalog_Product_Meta::get_meta( $product_id, 'disable_template', '' );
+		$disable_template = Rejaton_Catalog_Product_Meta::get_meta( $product_id, 'disable_template', '1' );
 		if ( '1' === (string) $disable_template && ! $is_preview ) {
 			$custom_content = get_post_field( 'post_content', $product_id );
 			return apply_filters( 'the_content', $custom_content );

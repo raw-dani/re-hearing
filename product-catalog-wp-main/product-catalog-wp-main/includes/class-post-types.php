@@ -32,10 +32,10 @@ class Rejaton_Catalog_Post_Types {
 
 		// 1. CPT rejaton_product
 		$product_labels = array(
-			'name'                  => _x( 'Produk Rejaton', 'Post type general name', 'rejaton-product-catalog' ),
+			'name'                  => _x( 'Katalog Produk', 'Post type general name', 'rejaton-product-catalog' ),
 			'singular_name'         => _x( 'Produk', 'Post type singular name', 'rejaton-product-catalog' ),
-			'menu_name'             => _x( 'Katalog Rejaton', 'Admin Menu text', 'rejaton-product-catalog' ),
-			'name_admin_bar'        => _x( 'Produk Rejaton', 'Add New on Toolbar', 'rejaton-product-catalog' ),
+			'menu_name'             => _x( 'Katalog Produk', 'Admin Menu text', 'rejaton-product-catalog' ),
+			'name_admin_bar'        => _x( 'Produk', 'Add New on Toolbar', 'rejaton-product-catalog' ),
 			'add_new'               => __( 'Tambah Produk', 'rejaton-product-catalog' ),
 			'add_new_item'          => __( 'Tambah Produk Baru', 'rejaton-product-catalog' ),
 			'new_item'              => __( 'Produk Baru', 'rejaton-product-catalog' ),

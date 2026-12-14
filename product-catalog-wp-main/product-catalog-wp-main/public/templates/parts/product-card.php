@@ -44,7 +44,7 @@ $cats       = get_the_terms( $product_id, 'rejaton_product_cat' );
 				?>
 				<div class="rj-no-thumb">
 					<span class="dashicons dashicons-camera"></span>
-					<span><?php esc_html_e( 'Foto Pompa Rejaton', 'rejaton-product-catalog' ); ?></span>
+					<span><?php esc_html_e( 'Foto Produk', 'rejaton-product-catalog' ); ?></span>
 				</div>
 			<?php } ?>
 		</a>
@@ -72,10 +72,10 @@ $cats       = get_the_terms( $product_id, 'rejaton_product_cat' );
 		<!-- Hearing Aid specs quick chips -->
 		<div class="rj-card-specs">
 			<?php
-			$merek_produk        = rejaton_get_field_value( $post_id, 'merek_produk' );
-			$kelas_produk        = rejaton_get_field_value( $post_id, 'kelas_produk' );
-			$jenis_perangkat     = rejaton_get_field_value( $post_id, 'jenis_perangkat' );
-			$tingkat_pendengaran = rejaton_get_field_value( $post_id, 'tingkat_pendengaran' );
+			$merek_produk        = rejaton_get_field_value( $product_id, 'merek_produk' );
+			$kelas_produk        = rejaton_get_field_value( $product_id, 'kelas_produk' );
+			$jenis_perangkat     = rejaton_get_field_value( $product_id, 'jenis_perangkat' );
+			$tingkat_pendengaran = rejaton_get_field_value( $product_id, 'tingkat_pendengaran' );
 			?>
 			<?php if ( ! empty( $merek_produk ) ) : ?>
 				<div class="rj-spec-chip" title="Merek">
@@ -109,14 +109,14 @@ $cats       = get_the_terms( $product_id, 'rejaton_product_cat' );
 
 	<?php
 	$compare_specs = array(
-		'Merek'       => rejaton_get_field_value( $post_id, 'merek_produk' ),
-		'Kelas'       => rejaton_get_field_value( $post_id, 'kelas_produk' ),
-		'Jenis Model' => rejaton_get_field_value( $post_id, 'jenis_perangkat' ),
-		'Kebutuhan'   => rejaton_get_field_value( $post_id, 'tingkat_pendengaran' ),
-		'Fitur'       => rejaton_get_field_value( $post_id, 'fitur_unggulan' ),
-		'Baterai'     => rejaton_get_field_value( $post_id, 'jenis_baterai' ),
-		'Bluetooth'   => rejaton_get_field_value( $post_id, 'kompatibilitas_bluetooth' ),
-		'Garansi'     => rejaton_get_field_value( $post_id, 'garansi' ),
+		'Merek'       => rejaton_get_field_value( $product_id, 'merek_produk' ),
+		'Kelas'       => rejaton_get_field_value( $product_id, 'kelas_produk' ),
+		'Jenis Model' => rejaton_get_field_value( $product_id, 'jenis_perangkat' ),
+		'Kebutuhan'   => rejaton_get_field_value( $product_id, 'tingkat_pendengaran' ),
+		'Fitur'       => rejaton_get_field_value( $product_id, 'fitur_unggulan' ),
+		'Baterai'     => rejaton_get_field_value( $product_id, 'jenis_baterai' ),
+		'Bluetooth'   => rejaton_get_field_value( $product_id, 'kompatibilitas_bluetooth' ),
+		'Garansi'     => rejaton_get_field_value( $product_id, 'garansi' ),
 	);
 	?>
 	<div class="rj-card-footer" style="display:flex; flex-direction:column; gap:8px;">

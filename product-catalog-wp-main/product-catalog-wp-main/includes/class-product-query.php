@@ -71,6 +71,19 @@ class Rejaton_Catalog_Product_Query {
 			$args['tax_query'] = $tax_query;
 		}
 
+		// 2b. Filter by Kelas Produk (_rj_kelas_produk)
+		if ( ! empty( $params['kelas_produk'] ) ) {
+			$kelas = is_array( $params['kelas_produk'] ) ? array_map( 'sanitize_text_field', $params['kelas_produk'] ) : array( sanitize_text_field( $params['kelas_produk'] ) );
+			if ( ! isset( $args['meta_query'] ) ) {
+				$args['meta_query'] = array();
+			}
+			$args['meta_query'][] = array(
+				'key'     => '_rj_kelas_produk',
+				'value'   => $kelas,
+				'compare' => 'IN',
+			);
+		}
+
 		// 3. Meta query (Numeric range filters: debit, head, solar power, tipe_pompa)
 		$meta_query = array();
 

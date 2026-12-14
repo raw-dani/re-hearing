@@ -217,3 +217,19 @@ function rejaton_get_whatsapp_url( $product_id = 0, $phone_number = '', $custom_
 
 	return 'https://wa.me/' . $clean_phone . '?text=' . rawurlencode( $custom_message );
 }
+
+/**
+ * Get product custom field value
+ *
+ * @param int    $product_id Product ID.
+ * @param string $key        Field key (without _rj_ prefix).
+ * @param mixed  $default    Default value if empty.
+ * @return mixed
+ */
+function rejaton_get_field_value( $product_id, $key, $default = '' ) {
+	if ( class_exists( 'Rejaton_Catalog_Product_Meta' ) ) {
+		return Rejaton_Catalog_Product_Meta::get_meta( $product_id, $key, $default );
+	}
+	$val = get_post_meta( $product_id, '_rj_' . $key, true );
+	return ( '' === $val || false === $val ) ? $default : $val;
+}

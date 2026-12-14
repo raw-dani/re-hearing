@@ -165,6 +165,34 @@ $all_fields      = Rejaton_Catalog_Field_Registry::get_all_fields();
 			<h2 class="rj-section-title"><?php esc_html_e( 'Deskripsi &amp; Spesifikasi Lengkap', 'rejaton-product-catalog' ); ?></h2>
 			<div class="rj-rendered-description">
 				<?php echo $rendered_desc; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
+				<?php
+				$disable_template = Rejaton_Catalog_Product_Meta::get_meta( $product_id, 'disable_template', '1' );
+				if ( '1' === $disable_template ) :
+					$spec_items = array(
+						'Merek'                       => rejaton_get_field_value( $product_id, 'merek_produk' ),
+						'Kelas Produk'                => rejaton_get_field_value( $product_id, 'kelas_produk' ),
+						'Jenis &amp; Model'           => rejaton_get_field_value( $product_id, 'jenis_perangkat' ),
+						'Tingkat Kebutuhan Pendengaran' => rejaton_get_field_value( $product_id, 'tingkat_pendengaran' ),
+						'Fitur Unggulan'              => rejaton_get_field_value( $product_id, 'fitur_unggulan' ),
+						'Baterai / Pengisian Daya'    => rejaton_get_field_value( $product_id, 'jenis_baterai' ),
+						'Kompatibilitas Bluetooth'    => rejaton_get_field_value( $product_id, 'kompatibilitas_bluetooth' ),
+						'Isi Paket Pembelian'         => rejaton_get_field_value( $product_id, 'isi_paket' ),
+						'Garansi Resmi'               => rejaton_get_field_value( $product_id, 'garansi' ),
+						'Ketersediaan'                => rejaton_get_field_value( $product_id, 'ketersediaan' ),
+					);
+					$has_specs = array_filter( $spec_items );
+					if ( ! empty( $has_specs ) ) :
+						?>
+						<h3><?php esc_html_e( 'Spesifikasi &amp; Informasi Produk', 'rejaton-product-catalog' ); ?></h3>
+						<ul>
+							<?php foreach ( $spec_items as $label => $val ) : ?>
+								<?php if ( ! empty( $val ) ) : ?>
+									<li><strong><?php echo $label; ?>:</strong> <?php echo esc_html( $val ); ?></li>
+								<?php endif; ?>
+							<?php endforeach; ?>
+						</ul>
+					<?php endif; ?>
+				<?php endif; ?>
 			</div>
 		</div>
 
@@ -179,6 +207,72 @@ $all_fields      = Rejaton_Catalog_Field_Registry::get_all_fields();
 				</a>
 			<?php endif; ?>
 		</div>
+
+		<?php
+		$current_kelas = rejaton_get_field_value( $product_id, 'kelas_produk' );
+		$current_merek = rejaton_get_field_value( $product_id, 'merek_produk' );
+		$related_meta  = array( 'relation' => 'OR' );
+		if ( ! empty( $current_kelas ) ) {
+			$related_meta[] = array(
+				'key'     => '_rj_kelas_produk',
+				'value'   => $current_kelas,
+				'compare' => '=',
+			);
+		}
+		if ( ! empty( $current_merek ) ) {
+			$related_meta[] = array(
+				'key'     => '_rj_merek_produk',
+				'value'   => $current_merek,
+				'compare' => '=',
+			);
+		}
+
+		if ( count( $related_meta ) > 1 ) :
+			$related_query = new WP_Query(
+				array(
+					'post_type'      => 'rejaton_product',
+					'post_status'    => 'publish',
+					'posts_per_page' => 3,
+					'post__not_in'   => array( $product_id ),
+					'orderby'        => 'rand',
+					'meta_query'     => $related_meta,
+				)
+			);
+			if ( $related_query->have_posts() ) :
+				?>
+				<div class="rj-section-block rj-related-products" style="margin-top:32px;">
+					<h2 class="rj-section-title"><?php esc_html_e( 'Produk Serupa', 'rejaton-product-catalog' ); ?></h2>
+					<style>
+						.rj-related-products .rj-products-grid {
+							display: grid;
+							grid-template-columns: repeat(3, minmax(0, 1fr));
+							gap: 20px;
+						}
+						@media (max-width: 900px) {
+							.rj-related-products .rj-products-grid {
+								grid-template-columns: repeat(2, minmax(0, 1fr));
+							}
+						}
+						@media (max-width: 600px) {
+							.rj-related-products .rj-products-grid {
+								grid-template-columns: 1fr;
+							}
+						}
+					</style>
+					<div class="rj-products-grid">
+						<?php
+						while ( $related_query->have_posts() ) :
+							$related_query->the_post();
+							include plugin_dir_path( __FILE__ ) . 'parts/product-card.php';
+						endwhile;
+						wp_reset_postdata();
+						?>
+					</div>
+				</div>
+				<?php
+			endif;
+		endif;
+		?>
 	</div>
 </div>
 

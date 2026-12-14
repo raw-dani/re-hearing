@@ -28,11 +28,20 @@ class Rejaton_Catalog_Filter_Controller {
 			$params['search'] = sanitize_text_field( wp_unslash( $request['s_prod'] ) );
 		}
 
-		if ( ! empty( $request['cat'] ) ) {
-			if ( is_array( $request['cat'] ) ) {
-				$params['category'] = array_map( 'sanitize_title', wp_unslash( $request['cat'] ) );
+		$cat_input = ! empty( $request['category'] ) ? $request['category'] : ( ! empty( $request['cat'] ) ? $request['cat'] : null );
+		if ( ! empty( $cat_input ) ) {
+			if ( is_array( $cat_input ) ) {
+				$params['category'] = array_map( 'sanitize_title', wp_unslash( $cat_input ) );
 			} else {
-				$params['category'] = array( sanitize_title( wp_unslash( $request['cat'] ) ) );
+				$params['category'] = array( sanitize_title( wp_unslash( $cat_input ) ) );
+			}
+		}
+
+		if ( ! empty( $request['kelas_produk'] ) ) {
+			if ( is_array( $request['kelas_produk'] ) ) {
+				$params['kelas_produk'] = array_map( 'sanitize_text_field', wp_unslash( $request['kelas_produk'] ) );
+			} else {
+				$params['kelas_produk'] = array( sanitize_text_field( wp_unslash( $request['kelas_produk'] ) ) );
 			}
 		}
 
