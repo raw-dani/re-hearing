@@ -324,6 +324,64 @@
       box-shadow: 0 12px 28px rgba(37, 211, 102, 0.48);
     }
 
+    /* Fullscreen Image Lightbox */
+    .rh-zoom-wrap {
+      position: relative;
+      border-radius: var(--rh-radius-lg);
+      overflow: hidden;
+      box-shadow: var(--rh-shadow-md);
+      border: 4px solid var(--rh-white);
+      cursor: zoom-in;
+    }
+
+    .rh-zoom-hint {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      background: rgba(6, 59, 31, 0.85);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      pointer-events: none;
+    }
+
+    #rh-img-lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 99999;
+      background: rgba(4, 28, 15, 0.9);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    #rh-img-lightbox img {
+      max-width: 96vw;
+      max-height: 90vh;
+      border-radius: 12px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+      object-fit: contain;
+    }
+
+    #rh-lightbox-close {
+      position: fixed;
+      top: 18px;
+      right: 22px;
+      background: #ffffff;
+      color: #063b1f;
+      border: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      font-size: 24px;
+      font-weight: 700;
+      cursor: pointer;
+      line-height: 1;
+    }
+
     @media (max-width: 992px) {
       .rh-grid-2,
       .rh-grid-3,
@@ -456,11 +514,8 @@
           <a href="https://wa.me/6285151993382?text=Halo%20RE%20Hearing%20Solutions,%20saya%20ingin%20berkonsultasi%20dengan%20tim%20Anda." target="_blank" rel="noopener" class="rh-btn rh-btn-primary">Konsultasi dengan Tim Kami</a>
         </div>
 
-        <!-- Ganti kotak ini dengan tag <img> foto tim asli Anda dari Media Library WordPress -->
-        <div class="rh-photo-slot">
-          <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
-          <strong>Area Foto Tim Asli RE Hearing Solutions</strong>
-          <span>Silakan ganti bagian ini dengan foto tim asli Anda dari Media Library WordPress (hindari foto stok agar kepercayaan pelanggan tetap terjaga).</span>
+        <div style="border-radius:var(--rh-radius-lg); overflow:hidden; box-shadow:var(--rh-shadow-md); border:4px solid var(--rh-white);">
+          <img src="https://re-hearing.web.id/wp-content/uploads/2026/12/aboutus.webp" alt="Tim RE Hearing Solutions" style="width:100%; height:auto; display:block; object-fit:cover;" />
         </div>
       </div>
     </div>
@@ -500,32 +555,23 @@
   <section class="rh-section rh-section-mint">
     <div class="rh-container">
       <div class="rh-grid-2" style="align-items:start;">
-        <!-- Ganti kotak ini dengan tag <img> foto tim/kegiatan di RS mitra Anda -->
-        <div class="rh-photo-slot" style="min-height:360px;">
-          <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-          <strong>Area Foto Layanan di RS Mitra / Home Service</strong>
-          <span>Tampilkan foto asli kegiatan konsultasi di rumah sakit mitra atau layanan home service Anda dari Media Library WordPress.</span>
+        <div class="rh-zoom-wrap" id="rh-jadwal-zoom" title="Klik untuk memperbesar peta">
+          <img src="https://re-hearing.web.id/wp-content/uploads/2026/12/jadwal-kunjungan.webp" alt="Jadwal Kunjungan Layanan RE Hearing Solutions" style="width:100%; height:auto; display:block; object-fit:cover;" />
+          <span class="rh-zoom-hint">Klik untuk perbesar</span>
         </div>
 
         <div class="rh-card">
           <h3>
             <svg class="rh-inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
-            Jadwal Layanan &amp; Lokasi RS KSO
+            Cara Membuat Janji Temu &amp; Home Service
           </h3>
-          <p style="margin-bottom:14px;">Layanan konsultasi dan pemeriksaan kami tersedia melalui janji temu di Rumah Sakit mitra (KSO) sesuai jadwal berikut:</p>
+          <p style="margin-bottom:14px;">Lihat peta di samping untuk jadwal kunjungan rutin mingguan dan wilayah layanan kami di Jawa Timur. Untuk kenyamanan Anda, pemesanan dilakukan melalui janji temu:</p>
           <ul style="margin-bottom:16px;">
-            <li><strong>Senin:</strong> RS Reksa Waluya Mojokerto</li>
-            <li><strong>Selasa:</strong> RSUD Jombang</li>
-            <li><strong>Rabu:</strong> RS Wonolangan Probolinggo</li>
-            <li><strong>Kamis:</strong> RS Aisyiyah Bojonegoro</li>
-            <li><strong>Jumat:</strong> RS Al Irsyad Surabaya</li>
-            <li><strong>Sabtu:</strong> RSUD Padangan Bojonegoro</li>
+            <li><strong>Pilih Wilayah &amp; Hari:</strong> Sesuaikan dengan jadwal kunjungan rutin atau ajukan <em>by appointment</em> untuk wilayah lainnya.</li>
+            <li><strong>Konfirmasi Titik Temu:</strong> Lokasi detail mitra layanan akan kami kirimkan setelah konfirmasi via WhatsApp.</li>
+            <li><strong>Surabaya Home Service:</strong> Nikmati layanan kunjungan langsung ke rumah khusus area Surabaya (<strong>Free Ongkir</strong>).</li>
           </ul>
-          <p style="font-size:14px; color:var(--rh-green-dark); background:var(--rh-mint-bg); padding:12px 14px; border-radius:10px; border:1px solid var(--rh-border); margin-bottom:16px;">
-            <strong>Surabaya Home Service:</strong> Gratis ongkos kirim (Free Ongkir).<br/>
-            <strong>Mitra RS &amp; Apotik Lainnya (By Appointment):</strong> RSUD Soegiri Lamongan, RSUD Zyn Sampang, RSUD Smart Pamekasan, Apotik Nusa Bojonegoro, Apotik Tunjung Wilis Nganjuk, RS Bhayangkara Porong Sidoarjo, dan RS Mitra Sehat Situbondo.
-          </p>
-          <a href="https://wa.me/6285151993382?text=Halo%20RE%20Hearing%20Solutions,%20saya%20ingin%20membuat%20janji%20temu%20di%20RS%20KSO%20atau%20Home%20Service%20Surabaya." target="_blank" rel="noopener" class="rh-btn rh-btn-primary">Buat Janji Temu via WhatsApp</a>
+          <a href="https://wa.me/6285151993382?text=Halo%20RE%20Hearing%20Solutions,%20saya%20ingin%20membuat%20janji%20temu%20atau%20Home%20Service%20Surabaya." target="_blank" rel="noopener" class="rh-btn rh-btn-primary">Buat Janji Temu via WhatsApp</a>
         </div>
       </div>
     </div>
@@ -538,4 +584,40 @@
     </svg>
     <span class="rh-wa-text">Konsultasi WhatsApp</span>
   </a>
+
+  <!-- Lightbox Popup -->
+  <div id="rh-img-lightbox" role="dialog" aria-modal="true" aria-label="Perbesar Gambar Jadwal">
+    <button type="button" id="rh-lightbox-close" aria-label="Tutup">&times;</button>
+    <img id="rh-lightbox-img" src="" alt="Jadwal Kunjungan Layanan RE Hearing Solutions" />
+  </div>
+
+  <script>
+    (function () {
+      var trigger = document.getElementById('rh-jadwal-zoom');
+      var lightbox = document.getElementById('rh-img-lightbox');
+      var lbImg = document.getElementById('rh-lightbox-img');
+      var closeBtn = document.getElementById('rh-lightbox-close');
+      if (!trigger || !lightbox || !lbImg) return;
+
+      trigger.addEventListener('click', function () {
+        var img = trigger.querySelector('img');
+        if (img) {
+          lbImg.src = img.src;
+          lightbox.style.display = 'flex';
+        }
+      });
+
+      function closeLightbox() {
+        lightbox.style.display = 'none';
+      }
+
+      closeBtn.addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', function (e) {
+        if (e.target === lightbox) closeLightbox();
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && lightbox.style.display === 'flex') closeLightbox();
+      });
+    })();
+  </script>
 </div>

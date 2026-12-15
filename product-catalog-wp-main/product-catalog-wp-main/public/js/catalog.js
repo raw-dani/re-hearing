@@ -193,7 +193,7 @@
    ========================================================================== */
 (function () {
 	document.addEventListener('DOMContentLoaded', function () {
-		var selected = [];
+		if (document.getElementById('rj-compare-bar')) return;
 		var maxItems = 3;
 
 		var bar = document.createElement('div');
@@ -211,11 +211,27 @@
 			'<div id="rj-compare-body"></div></div>';
 		document.body.appendChild(modal);
 
+		function getSelectedItems() {
+			var items = [];
+			document.querySelectorAll('.rj-btn-compare.active').forEach(function (btn) {
+				var specs = {};
+				try { specs = JSON.parse(btn.getAttribute('data-compare-specs') || '{}'); } catch (err) {}
+				items.push({
+					id: btn.getAttribute('data-compare-id'),
+					title: btn.getAttribute('data-compare-title'),
+					url: btn.getAttribute('data-compare-url'),
+					specs: specs
+				});
+			});
+			return items;
+		}
+
 		function updateBar() {
 			var countEl = document.getElementById('rj-compare-count');
-			if (selected.length > 0) {
+			var count = document.querySelectorAll('.rj-btn-compare.active').length;
+			if (count > 0) {
 				bar.style.display = 'flex';
-				countEl.textContent = selected.length + ' produk dipilih (maks. ' + maxItems + ')';
+				countEl.textContent = count + ' produk dipilih (maks. ' + maxItems + ')';
 			} else {
 				bar.style.display = 'none';
 			}
@@ -224,25 +240,14 @@
 		document.addEventListener('click', function (e) {
 			var btn = e.target.closest('.rj-btn-compare');
 			if (!btn) return;
-			var id = btn.getAttribute('data-compare-id');
-			var idx = selected.findIndex(function (item) { return item.id === id; });
-			if (idx > -1) {
-				selected.splice(idx, 1);
+			if (btn.classList.contains('active')) {
 				btn.classList.remove('active');
 				btn.textContent = '+ Bandingkan Produk';
 			} else {
-				if (selected.length >= maxItems) {
+				if (document.querySelectorAll('.rj-btn-compare.active').length >= maxItems) {
 					alert('Maksimal ' + maxItems + ' produk yang dapat dibandingkan sekaligus.');
 					return;
 				}
-				var specs = {};
-				try { specs = JSON.parse(btn.getAttribute('data-compare-specs') || '{}'); } catch (err) {}
-				selected.push({
-					id: id,
-					title: btn.getAttribute('data-compare-title'),
-					url: btn.getAttribute('data-compare-url'),
-					specs: specs
-				});
 				btn.classList.add('active');
 				btn.textContent = '✓ Dipilih';
 			}
@@ -250,7 +255,6 @@
 		});
 
 		document.getElementById('rj-compare-clear').addEventListener('click', function () {
-			selected = [];
 			document.querySelectorAll('.rj-btn-compare.active').forEach(function (b) {
 				b.classList.remove('active');
 				b.textContent = '+ Bandingkan Produk';
@@ -259,6 +263,7 @@
 		});
 
 		document.getElementById('rj-compare-open').addEventListener('click', function () {
+			var selected = getSelectedItems();
 			if (selected.length < 2) {
 				alert('Pilih minimal 2 produk untuk dibandingkan.');
 				return;
