@@ -257,6 +257,12 @@
         <span><strong>Standar Editorial:</strong> Artikel kesehatan disusun berdasarkan referensi medis yang dapat dipertanggungjawabkan dan ditinjau oleh tenaga profesional yang kompeten.</span>
       </div>
 
+      <!-- Pencarian Artikel -->
+      <div style="max-width: 520px; margin: 22px auto 16px;">
+        <input type="search" id="rh-blog-search" placeholder="Cari artikel edukasi pendengaran..."
+          style="width: 100%; padding: 12px 18px; border-radius: 999px; border: 1.5px solid var(--rh-border); font-size: 15px; font-family: inherit; outline: none; box-sizing: border-box; background: #fff; color: var(--rh-text-dark);" />
+      </div>
+
       <!-- 7 Kategori Artikel -->
       <div class="rh-cat-bar" id="rh-cat-bar">
         <button type="button" class="rh-cat-btn active" data-cat="all">Semua Artikel</button>
@@ -323,29 +329,40 @@
 
   <script>
     (function () {
-      // 1. Filter kategori instan
+      // 1. Filter kategori & pencarian artikel instan
       var buttons = document.querySelectorAll('#rh-cat-bar .rh-cat-btn');
+      var searchInput = document.getElementById('rh-blog-search');
       var grid = document.getElementById('rh-blog-grid');
+      var activeCat = 'all';
+
+      function applyBlogFilters() {
+        var query = searchInput ? searchInput.value.trim().toLowerCase() : '';
+        var cards = grid.querySelectorAll('.rh-post-card');
+        cards.forEach(function (card) {
+          var cardCats = (card.getAttribute('data-cats') || card.getAttribute('data-cat') || '').toLowerCase();
+          var cardText = (card.textContent || '').toLowerCase();
+          var matchCat = (activeCat === 'all' || cardCats.indexOf(activeCat.toLowerCase()) !== -1);
+          var matchSearch = (!query || cardText.indexOf(query) !== -1);
+          card.style.display = (matchCat && matchSearch) ? 'flex' : 'none';
+        });
+      }
 
       buttons.forEach(function (btn) {
         btn.addEventListener('click', function () {
           buttons.forEach(function (b) { b.classList.remove('active'); });
           btn.classList.add('active');
-          var cat = btn.getAttribute('data-cat');
-          var cards = grid.querySelectorAll('.rh-post-card');
-          cards.forEach(function (card) {
-            if (cat === 'all' || card.getAttribute('data-cat') === cat) {
-              card.style.display = 'flex';
-            } else {
-              card.style.display = 'none';
-            }
-          });
+          activeCat = btn.getAttribute('data-cat');
+          applyBlogFilters();
         });
       });
 
+      if (searchInput) {
+        searchInput.addEventListener('input', applyBlogFilters);
+      }
+
       // 2. Sinkronisasi otomatis dengan database WordPress (REST API) tanpa jeda load
       if (typeof fetch === 'function') {
-        fetch('/wp-json/wp/v2/posts?per_page=9&_embed')
+        fetch('/wp-json/wp/v2/posts?per_page=100&_embed')
           .then(function (res) {
             if (!res.ok) throw new Error('WP REST API unavailable');
             return res.json();
@@ -354,14 +371,22 @@
             if (!Array.isArray(posts) || posts.length === 0) return;
             grid.innerHTML = posts.map(function (post) {
               var catName = 'Edukasi Pendengaran';
+              var catTokens = ['all'];
               try {
-                catName = post._embedded['wp:term'][0][0].name || catName;
+                var terms = post._embedded['wp:term'][0] || [];
+                if (terms.length > 0) {
+                  catName = terms[0].name || catName;
+                  terms.forEach(function (t) {
+                    if (t.slug) catTokens.push(t.slug.toLowerCase());
+                    if (t.name) catTokens.push(t.name.toLowerCase());
+                  });
+                }
               } catch (e) {}
               var excerpt = (post.excerpt && post.excerpt.rendered)
                 ? post.excerpt.rendered.replace(/<[^>]+>/g, '').slice(0, 130) + '...'
                 : '';
               return (
-                '<article class="rh-post-card" data-cat="all">' +
+                '<article class="rh-post-card" data-cats="' + catTokens.join(' ') + '">' +
                   '<span class="rh-post-cat">' + catName + '</span>' +
                   '<h2>' + post.title.rendered + '</h2>' +
                   '<p>' + excerpt + '</p>' +
